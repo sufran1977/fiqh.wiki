@@ -1,0 +1,1845 @@
+
+
+<!doctype html>
+
+<!--[if IE 9 ]><html class="no-js csscalc no-flexbox ie9" lang="en"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--><html class="no-js" lang="en"><!--<![endif]-->
+  <head>
+    <meta charset="utf-8"> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, height=device-height, minimum-scale=1.0, user-scalable=0">
+    <meta name="theme-color" content="#c6a85b">
+
+    <title>
+      Hafoof &ndash; HAFOOF custom T-shirts
+    </title><meta name="description" content="Hafoof is your creative platform for custom T-shirts and custom clothing. You can explore our easy to use Customize Tool and make your own T-shirt or other personalized clothing products to spread your unique message. Design your own T-shirt by customizing your own text, design, or image on a variety of custom products"><link rel="canonical" href="https://www.hafoof.com/"><link rel="shortcut icon" href="//cdn.shopify.com/s/files/1/0264/7595/4260/files/FaviconLogo_6588af8f-d848-453c-82f4-6a989e173d9c_32x32.png?v=1568187329" type="image/png">
+<meta property="og:type" content="website">
+  <meta property="og:title" content="Hafoof"><meta property="og:description" content="Hafoof is your creative platform for custom T-shirts and custom clothing. You can explore our easy to use Customize Tool and make your own T-shirt or other personalized clothing products to spread your unique message. Design your own T-shirt by customizing your own text, design, or image on a variety of custom products"><meta property="og:url" content="https://www.hafoof.com/">
+<meta property="og:site_name" content="HAFOOF custom T-shirts"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Hafoof">
+  <meta name="twitter:description" content="Hafoof is your creative platform for custom T-shirts and custom clothing. You can explore our easy to use Customize Tool and make your own T-shirt or other personalized clothing products to spread your unique message. Design your own T-shirt by customizing your own text, design, or image on a variety of custom products"><link href="//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/ndnapps-sociallogin.css?v=6946781037731438960" rel="stylesheet" type="text/css" media="all" />
+<script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta name="google-site-verification" content="WBKlxChcS8i7zPzUd0FQEmQzdKX_HHzK2FkkhF1nBt0">
+<meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/26475954260/digital_wallets/dialog">
+<meta name="shopify-checkout-api-token" content="1f6cebed5a196a6a1243765f529e574e">
+<meta id="in-context-paypal-metadata" data-shop-id="26475954260" data-venmo-supported="false" data-environment="production" data-locale="en_US" data-paypal-v4="true" data-currency="USD">
+<link rel="alternate" hreflang="x-default" href="https://www.hafoof.com/">
+<link rel="alternate" hreflang="en" href="https://www.hafoof.com/">
+<link rel="alternate" hreflang="ar" href="https://www.hafoof.com/ar">
+<link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
+<script id="shopify-features" type="application/json">{"accessToken":"1f6cebed5a196a6a1243765f529e574e","betas":["rich-media-storefront-analytics"],"domain":"www.hafoof.com","predictiveSearch":true,"shopId":26475954260,"smart_payment_buttons_url":"https:\/\/cdn.shopify.com\/shopifycloud\/payment-sheet\/assets\/latest\/spb.en.js","dynamic_checkout_cart_url":"https:\/\/cdn.shopify.com\/shopifycloud\/payment-sheet\/assets\/latest\/dynamic-checkout-cart.en.js","locale":"en"}</script>
+<script>var Shopify = Shopify || {};
+Shopify.shop = "hafoof.myshopify.com";
+Shopify.locale = "en";
+Shopify.currency = {"active":"USD","rate":"1.0"};
+Shopify.theme = {"name":"Trademark","id":75302240340,"theme_store_id":816,"role":"main"};
+Shopify.theme.handle = "null";
+Shopify.theme.style = {"id":null,"handle":null};
+Shopify.cdnHost = "cdn.shopify.com";</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script>!function(o){function n(){var o=[];function n(){o.push(Array.prototype.slice.apply(arguments))}return n.q=o,n}var t=o.Shopify=o.Shopify||{};t.loadFeatures=n(),t.autoloadFeatures=n()}(window);</script>
+<script>(function() {
+  function asyncLoad() {
+    var urls = ["\/\/cdn.ywxi.net\/js\/partner-shopify.js?shop=hafoof.myshopify.com","https:\/\/www.ndnapps.com\/ndnapps\/sociallogin\/js\/frontend\/app.20190227.js?shop=hafoof.myshopify.com","https:\/\/www.ndnapps.com\/ndnapps\/contact-form\/js\/ndnapps-contactform.js?shop=hafoof.myshopify.com","https:\/\/ff.spod.com\/fulfillment\/shopify\/js\/customize-product-script.js?v=1\u0026shop=hafoof.myshopify.com","https:\/\/ff.spod.com\/fulfillment\/shopify\/js\/view-selector.js?v=1\u0026shop=hafoof.myshopify.com","https:\/\/app.coupo.co\/cookie-bar.js?shop=hafoof.myshopify.com","https:\/\/front.optimonk.com\/public\/70068\/shopify\/preload.js?shop=hafoof.myshopify.com","https:\/\/faq.ndnapps.com\/js\/frontend\/app.20180905.js?shop=hafoof.myshopify.com","https:\/\/a.mailmunch.co\/widgets\/site-750709-29ccadca9430ea46fcba91dde5a0c5bb764a2ebb.js?shop=hafoof.myshopify.com","https:\/\/str.rise-ai.com\/?shop=hafoof.myshopify.com","https:\/\/strn.rise-ai.com\/?shop=hafoof.myshopify.com","https:\/\/cdn.weglot.com\/weglot_script_tag.js?shop=hafoof.myshopify.com"];
+    for (var i = 0; i < urls.length; i++) {
+      var s = document.createElement('script');
+      s.type = 'text/javascript';
+      s.async = true;
+      s.src = urls[i];
+      var x = document.getElementsByTagName('script')[0];
+      x.parentNode.insertBefore(s, x);
+    }
+  };
+  if(window.attachEvent) {
+    window.attachEvent('onload', asyncLoad);
+  } else {
+    window.addEventListener('load', asyncLoad, false);
+  }
+})();</script>
+<script id="__st">var __st={"a":26475954260,"offset":-28800,"reqid":"ffbe18ee-af54-4365-abf9-d4c429858ed8","pageurl":"www.hafoof.com\/","u":"fc56199d270f","p":"home"};</script>
+<script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+<script>window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+window.ShopifyAnalytics.meta.currency = 'USD';
+var meta = {"page":{"pageType":"home"}};
+for (var attr in meta) {
+  window.ShopifyAnalytics.meta[attr] = meta[attr];
+}</script>
+<script>window.ShopifyAnalytics.merchantGoogleAnalytics = function() {
+  
+};
+</script>
+<script class="analytics">(window.gaDevIds=window.gaDevIds||[]).push('BwiEti');
+
+
+(function () {
+  var customDocumentWrite = function(content) {
+    var jquery = null;
+
+    if (window.jQuery) {
+      jquery = window.jQuery;
+    } else if (window.Checkout && window.Checkout.$) {
+      jquery = window.Checkout.$;
+    }
+
+    if (jquery) {
+      jquery('body').append(content);
+    }
+  };
+
+  var hasLoggedConversion = function(token) {
+    if (document.cookie.indexOf('loggedConversion=' + window.location.pathname) !== -1) {
+      return true;
+    }
+    if (token) {
+      return document.cookie.indexOf('loggedConversion=' + token) !== -1;
+    }
+    return false;
+  }
+
+  var setCookieIfConversion = function(token) {
+    if (token) {
+      var twoMonthsFromNow = new Date(Date.now());
+      twoMonthsFromNow.setMonth(twoMonthsFromNow.getMonth() + 2);
+
+      document.cookie = 'loggedConversion=' + token + '; expires=' + twoMonthsFromNow;
+    }
+  }
+
+  var trekkie = window.ShopifyAnalytics.lib = window.trekkie = window.trekkie || [];
+  if (trekkie.integrations) {
+    return;
+  }
+  trekkie.methods = [
+    'identify',
+    'page',
+    'ready',
+    'track',
+    'trackForm',
+    'trackLink'
+  ];
+  trekkie.factory = function(method) {
+    return function() {
+      var args = Array.prototype.slice.call(arguments);
+      args.unshift(method);
+      trekkie.push(args);
+      return trekkie;
+    };
+  };
+  for (var i = 0; i < trekkie.methods.length; i++) {
+    var key = trekkie.methods[i];
+    trekkie[key] = trekkie.factory(key);
+  }
+  trekkie.load = function(config) {
+    trekkie.config = config;
+    var first = document.getElementsByTagName('script')[0];
+    var script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.onerror = function(e) {
+      var scriptFallback = document.createElement('script');
+      scriptFallback.type = 'text/javascript';
+      scriptFallback.onerror = function(error) {
+              var Monorail = {
+      produce: function produce(monorailDomain, schemaId, payload) {
+        var currentMs = new Date().getTime();
+        var event = {
+          schema_id: schemaId,
+          payload: payload,
+          metadata: {
+            event_created_at_ms: currentMs,
+            event_sent_at_ms: currentMs
+          }
+        };
+        return Monorail.sendRequest("https://" + monorailDomain + "/v1/produce", JSON.stringify(event));
+      },
+      sendRequest: function sendRequest(endpointUrl, payload) {
+        // Try the sendBeacon API
+        if (window && window.navigator && typeof window.navigator.sendBeacon === 'function' && typeof window.Blob === 'function' && !Monorail.isIos12()) {
+          var blobData = new window.Blob([payload], {
+            type: 'text/plain'
+          });
+    
+          if (window.navigator.sendBeacon(endpointUrl, blobData)) {
+            return true;
+          } // sendBeacon was not successful
+    
+        } // XHR beacon   
+    
+        var xhr = new XMLHttpRequest();
+    
+        try {
+          xhr.open('POST', endpointUrl);
+          xhr.setRequestHeader('Content-Type', 'text/plain');
+          xhr.send(payload);
+        } catch (e) {
+          console.log(e);
+        }
+    
+        return false;
+      },
+      isIos12: function isIos12() {
+        return window.navigator.userAgent.lastIndexOf('iPhone; CPU iPhone OS 12_') !== -1 || window.navigator.userAgent.lastIndexOf('iPad; CPU OS 12_') !== -1;
+      }
+    };
+    Monorail.produce('monorail-edge.shopifysvc.com',
+      'trekkie_storefront_load_errors/1.1',
+      {shop_id: 26475954260,
+      theme_id: 75302240340,
+      app_name: "storefront",
+      context_url: window.location.href,
+      source_url: "https://cdn.shopify.com/s/trekkie.storefront.a912d99e7f80608b6575b820485ff3c0c991ca75.min.js"});
+
+      };
+      scriptFallback.async = true;
+      scriptFallback.src = 'https://cdn.shopify.com/s/trekkie.storefront.a912d99e7f80608b6575b820485ff3c0c991ca75.min.js';
+      first.parentNode.insertBefore(scriptFallback, first);
+    };
+    script.async = true;
+    script.src = 'https://cdn.shopify.com/s/trekkie.storefront.a912d99e7f80608b6575b820485ff3c0c991ca75.min.js';
+    first.parentNode.insertBefore(script, first);
+  };
+  trekkie.load(
+    {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":26475954260,"isMerchantRequest":null,"themeId":75302240340,"themeCityHash":"2298839672040193225","contentLanguage":"en","currency":"USD"},"isServerSideCookieWritingEnabled":true,"isPixelGateEnabled":true},"Performance":{"navigationTimingApiMeasurementsEnabled":true,"navigationTimingApiMeasurementsSampleRate":1},"Google Analytics":{"trackingId":"UA-160774122-1","domain":"auto","siteSpeedSampleRate":"10","enhancedEcommerce":true,"doubleClick":true,"includeSearch":true},"Facebook Pixel":{"pixelIds":["493761994651997"],"agent":"plshopify1.2"},"Session Attribution":{}}
+  );
+
+  var loaded = false;
+  trekkie.ready(function() {
+    if (loaded) return;
+    loaded = true;
+
+    window.ShopifyAnalytics.lib = window.trekkie;
+    
+      ga('require', 'linker');
+      function addListener(element, type, callback) {
+        if (element.addEventListener) {
+          element.addEventListener(type, callback);
+        }
+        else if (element.attachEvent) {
+          element.attachEvent('on' + type, callback);
+        }
+      }
+      function decorate(event) {
+        event = event || window.event;
+        var target = event.target || event.srcElement;
+        if (target && (target.getAttribute('action') || target.getAttribute('href'))) {
+          ga(function (tracker) {
+            var linkerParam = tracker.get('linkerParam');
+            document.cookie = '_shopify_ga=' + linkerParam + '; ' + 'path=/';
+          });
+        }
+      }
+      addListener(window, 'load', function(){
+        for (var i=0; i < document.forms.length; i++) {
+          var action = document.forms[i].getAttribute('action');
+          if(action && action.indexOf('/cart') >= 0) {
+            addListener(document.forms[i], 'submit', decorate);
+          }
+        }
+        for (var i=0; i < document.links.length; i++) {
+          var href = document.links[i].getAttribute('href');
+          if(href && href.indexOf('/checkout') >= 0) {
+            addListener(document.links[i], 'click', decorate);
+          }
+        }
+      });
+    
+
+    var originalDocumentWrite = document.write;
+    document.write = customDocumentWrite;
+    try { window.ShopifyAnalytics.merchantGoogleAnalytics.call(this); } catch(error) {};
+    document.write = originalDocumentWrite;
+      (function () {
+        if (window.BOOMR && (window.BOOMR.version || window.BOOMR.snippetExecuted)) {
+          return;
+        }
+        window.BOOMR = window.BOOMR || {};
+        window.BOOMR.snippetStart = new Date().getTime();
+        window.BOOMR.snippetExecuted = true;
+        window.BOOMR.snippetVersion = 12;
+        window.BOOMR.application = "storefront-renderer";
+        window.BOOMR.themeName = "Trademark";
+        window.BOOMR.themeVersion = "3.5.2";
+        window.BOOMR.shopId = 26475954260;
+        window.BOOMR.themeId = 75302240340;
+        window.BOOMR.url =
+          "https://cdn.shopify.com/shopifycloud/boomerang/shopify-boomerang-1.0.0.min.js";
+        var where = document.currentScript || document.getElementsByTagName("script")[0];
+        var parentNode = where.parentNode;
+        var promoted = false;
+        var LOADER_TIMEOUT = 3000;
+        function promote() {
+          if (promoted) {
+            return;
+          }
+          var script = document.createElement("script");
+          script.id = "boomr-scr-as";
+          script.src = window.BOOMR.url;
+          script.async = true;
+          parentNode.appendChild(script);
+          promoted = true;
+        }
+        function iframeLoader(wasFallback) {
+          promoted = true;
+          var dom, bootstrap, iframe, iframeStyle;
+          var doc = document;
+          var win = window;
+          window.BOOMR.snippetMethod = wasFallback ? "if" : "i";
+          bootstrap = function(parent, scriptId) {
+            var script = doc.createElement("script");
+            script.id = scriptId || "boomr-if-as";
+            script.src = window.BOOMR.url;
+            BOOMR_lstart = new Date().getTime();
+            parent = parent || doc.body;
+            parent.appendChild(script);
+          };
+          if (!window.addEventListener && window.attachEvent && navigator.userAgent.match(/MSIE [67]./)) {
+            window.BOOMR.snippetMethod = "s";
+            bootstrap(parentNode, "boomr-async");
+            return;
+          }
+          iframe = document.createElement("IFRAME");
+          iframe.src = "about:blank";
+          iframe.title = "";
+          iframe.role = "presentation";
+          iframe.loading = "eager";
+          iframeStyle = (iframe.frameElement || iframe).style;
+          iframeStyle.width = 0;
+          iframeStyle.height = 0;
+          iframeStyle.border = 0;
+          iframeStyle.display = "none";
+          parentNode.appendChild(iframe);
+          try {
+            win = iframe.contentWindow;
+            doc = win.document.open();
+          } catch (e) {
+            dom = document.domain;
+            iframe.src = "javascript:var d=document.open();d.domain='" + dom + "';void(0);";
+            win = iframe.contentWindow;
+            doc = win.document.open();
+          }
+          if (dom) {
+            doc._boomrl = function() {
+              this.domain = dom;
+              bootstrap();
+            };
+            doc.write("<body onload='document._boomrl();'>");
+          } else {
+            win._boomrl = function() {
+              bootstrap();
+            };
+            if (win.addEventListener) {
+              win.addEventListener("load", win._boomrl, false);
+            } else if (win.attachEvent) {
+              win.attachEvent("onload", win._boomrl);
+            }
+          }
+          doc.close();
+        }
+        var link = document.createElement("link");
+        if (link.relList &&
+          typeof link.relList.supports === "function" &&
+          link.relList.supports("preload") &&
+          ("as" in link)) {
+          window.BOOMR.snippetMethod = "p";
+          link.href = window.BOOMR.url;
+          link.rel = "preload";
+          link.as = "script";
+          link.addEventListener("load", promote);
+          link.addEventListener("error", function() {
+            iframeLoader(true);
+          });
+          setTimeout(function() {
+            if (!promoted) {
+              iframeLoader(true);
+            }
+          }, LOADER_TIMEOUT);
+          BOOMR_lstart = new Date().getTime();
+          parentNode.appendChild(link);
+        } else {
+          iframeLoader(false);
+        }
+        function boomerangSaveLoadTime(e) {
+          window.BOOMR_onload = (e && e.timeStamp) || new Date().getTime();
+        }
+        if (window.addEventListener) {
+          window.addEventListener("load", boomerangSaveLoadTime, false);
+        } else if (window.attachEvent) {
+          window.attachEvent("onload", boomerangSaveLoadTime);
+        }
+        if (document.addEventListener) {
+          document.addEventListener("onBoomerangLoaded", function(e) {
+            e.detail.BOOMR.init({
+              producer_url: "https://monorail-edge.shopifysvc.com/v1/produce",
+              ResourceTiming: {
+                enabled: true,
+                trackedResourceTypes: ["script", "img", "css"]
+              },
+            });
+            e.detail.BOOMR.t_end = new Date().getTime();
+          });
+        } else if (document.attachEvent) {
+          document.attachEvent("onpropertychange", function(e) {
+            if (!e) e=event;
+            if (e.propertyName === "onBoomerangLoaded") {
+              e.detail.BOOMR.init({
+                producer_url: "https://monorail-edge.shopifysvc.com/v1/produce",
+                ResourceTiming: {
+                  enabled: true,
+                  trackedResourceTypes: ["script", "img", "css"]
+                },
+              });
+              e.detail.BOOMR.t_end = new Date().getTime();
+            }
+          });
+        }
+      })();
+    
+
+    
+        window.ShopifyAnalytics.lib.page(
+          null,
+          {"pageType":"home"}
+        );
+      
+
+    var match = window.location.pathname.match(/checkouts\/(.+)\/(thank_you|post_purchase)/)
+    var token = match? match[1]: undefined;
+    if (!hasLoggedConversion(token)) {
+      setCookieIfConversion(token);
+      
+    }
+  });
+
+  
+      var eventsListenerScript = document.createElement('script');
+      eventsListenerScript.async = true;
+      eventsListenerScript.src = "//cdn.shopify.com/shopifycloud/shopify/assets/shop_events_listener-68ba3f1321f00bf07cb78a03841621079812265e950cdccade3463749ea2705e.js";
+      document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
+    
+})();</script>
+<script>!function(e){e.addEventListener("DOMContentLoaded",function(){var t;null!==e.querySelector('form[action^="/contact"] input[name="form_type"][value="contact"]')&&(window.Shopify=window.Shopify||{},window.Shopify.recaptchaV3=window.Shopify.recaptchaV3||{siteKey:"6LcCR2cUAAAAANS1Gpq_mDIJ2pQuJphsSQaUEuc9"},(t=e.createElement("script")).setAttribute("src","https://cdn.shopify.com/shopifycloud/storefront-recaptcha-v3/v0.1/index.js"),e.body.appendChild(t))})}(document);</script>
+<script integrity="sha256-JP8SIsmqE7shdlPA0+ooxAp5aigObaKa1CHuwqYHXIY=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//cdn.shopify.com/shopifycloud/shopify/assets/storefront/load_feature-24ff1222c9aa13bb217653c0d3ea28c40a796a280e6da29ad421eec2a6075c86.js" crossorigin="anonymous"></script>
+<script integrity="sha256-h+g5mYiIAULyxidxudjy/2wpCz/3Rd1CbrDf4NudHa4=" data-source-attribution="shopify.dynamic-checkout" defer="defer" src="//cdn.shopify.com/shopifycloud/shopify/assets/storefront/features-87e8399988880142f2c62771b9d8f2ff6c290b3ff745dd426eb0dfe0db9d1dae.js" crossorigin="anonymous"></script>
+
+
+<style id="shopify-dynamic-checkout-cart">@media screen and (min-width: 750px) {
+  #dynamic-checkout-cart {
+    min-height: 50px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  #dynamic-checkout-cart {
+    min-height: 60px;
+  }
+}
+</style><script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+
+	
+<script src="//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/ndnapps-contactform-script.js?v=10226309040650689387" type="text/javascript"></script>
+<script src="//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/ndnapps-sociallogin-script.js?v=15497684903941928456" type="text/javascript"></script>
+
+    <link href="//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/theme.scss.css?v=56640036149422757" rel="stylesheet" type="text/css" media="all" />
+
+    <script src="//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/lazysizes.min.js?v=17435836340443258698" async></script>
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/modernizr.min.js?v=1168928363785001710"></script>
+
+    <script>
+      // This allows to expose several variables to the global scope, to be used in scripts
+      window.theme = {
+        template: "index",
+        currentPage: 1,
+        localeRootUrl: '',
+        shopCurrency: "USD",
+        moneyFormat: "${{amount}}",
+        moneyWithCurrencyFormat: "${{amount}} USD",
+        collectionSortBy: null,
+        locale: "en"
+      };
+
+      window.languages = {
+        productLabelsOnSale: "On Sale",
+        productFormAddToCart: "Add to cart",
+        productFormSoldOut: "Sold Out",
+        productFormUnavailable: "Unavailable",
+        cartEstimatedShipping: "+ Estimated shipping: ",
+        shippingEstimatorSubmit: "Estimate",
+        shippingEstimatorSubmitting: "Estimating...",
+        recoverPasswordTitle: "Recover password",
+        cartDeleteTitle: "Delete"
+      }
+    </script>
+<link rel="alternate" hreflang="en" href="https://www.hafoof.com/">
+<link rel="alternate" hreflang="ar" href="https://www.hafoof.com/a/l/ar/">
+    
+
+<!--Start Weglot Script-->
+<script src="//cdn.weglot.com/weglot.min.js"></script>
+<script id="has-script-tags">Weglot.initialize({ api_key:"wg_f00273197a87b4f7ae19a61390e5a78d4" });</script>
+<!--End Weglot Script-->
+
+<meta property="og:image" content="https://cdn.shopify.com/s/files/1/0264/7595/4260/files/InstagramProfilePhoto.png?height=628&pad_color=fff&v=1590818899&width=1200" />
+<meta property="og:image:secure_url" content="https://cdn.shopify.com/s/files/1/0264/7595/4260/files/InstagramProfilePhoto.png?height=628&pad_color=fff&v=1590818899&width=1200" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="628" />
+</head><body class="trademark--v3 template-index ">
+<svg style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <symbol id="icon-plus" viewBox="0 0 32 32">
+      <title>plus</title>
+      <path class="path1" d="M31.273 14.545h-13.818v-13.818c0-0.401-0.326-0.727-0.727-0.727h-1.455c-0.401 0-0.727 0.326-0.727 0.727v13.818h-13.818c-0.401 0-0.727 0.326-0.727 0.727v1.455c0 0.401 0.326 0.727 0.727 0.727h13.818v13.818c0 0.401 0.326 0.727 0.727 0.727h1.455c0.401 0 0.727-0.326 0.727-0.727v-13.818h13.818c0.401 0 0.727-0.326 0.727-0.727v-1.455c0-0.401-0.326-0.727-0.727-0.727z"></path>
+    </symbol>
+    <symbol id="icon-minus" viewBox="0 0 32 32">
+      <title>minus</title>
+      <path class="path1" d="M0.727 17.455h30.545c0.401 0 0.727-0.326 0.727-0.727v-1.455c0-0.401-0.326-0.727-0.727-0.727h-30.545c-0.401 0-0.727 0.326-0.727 0.727v1.455c0 0.401 0.326 0.727 0.727 0.727z"></path>
+    </symbol>
+    <symbol id="icon-cross" viewBox="0 0 32 32">
+      <title>cross</title>
+      <path class="path1" d="M28.908 0.376l-12.907 12.907-12.907-12.907c-0.376-0.375-0.984-0.376-1.358 0l-1.359 1.358c-0.376 0.376-0.376 0.984 0 1.358l12.908 12.907-12.908 12.907c-0.376 0.376-0.376 0.984 0 1.358l1.358 1.358c0.376 0.375 0.984 0.375 1.358 0l12.907-12.907 12.907 12.907c0.376 0.375 0.984 0.376 1.358 0l1.358-1.358c0.376-0.376 0.376-0.984 0-1.358l-12.906-12.907 12.907-12.907c0.376-0.376 0.376-0.984 0-1.358l-1.358-1.358c-0.375-0.376-0.984-0.376-1.358 0z"></path>
+    </symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 17 32">
+      <title>arrow-left</title>
+      <path class="path1" fill="none" stroke="currentColor" stroke-width="1.7808" stroke-miterlimit="4" stroke-linecap="butt" stroke-linejoin="miter" d="M15.578 30.25l-14.251-14.251 14.251-14.249"></path>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 17 32">
+      <title>arrow-right</title>
+      <path class="path1" fill="none" stroke="currentColor" stroke-width="1.7808" stroke-miterlimit="4" stroke-linecap="butt" stroke-linejoin="miter" d="M1.328 1.75l14.25 14.25-14.25 14.25"></path>
+    </symbol>
+    <symbol id="icon-arrow-bottom" viewBox="0 0 30 32">
+      <title>arrow-bottom</title>
+      <path class="path1" fill="none" stroke="currentColor" stroke-width="1.7808" stroke-miterlimit="4" stroke-linecap="butt" stroke-linejoin="miter" d="M29.25 8.875l-14.25 14.25-14.25-14.25"></path>
+    </symbol>
+    <symbol id="icon-cart" viewBox="0 0 25 32">
+      <title>cart</title>
+      <path class="path1" d="M22.957 6.957h-3.478c0-3.899-3.011-6.959-6.927-6.959s-6.986 3.060-6.986 6.959v0h-3.478c-1.093 0-2.087 0.993-2.087 2.081v20.995c0 1.088 0.886 1.97 1.978 1.97h21.087c1.093 0 1.978-0.882 1.978-1.97v-20.99c0-1.088-0.994-2.087-2.087-2.087zM8.348 6.957c0-2.371 1.821-4.189 4.203-4.189s4.145 1.818 4.145 4.189v0h-8.348z"></path>
+    </symbol>
+    <symbol id="icon-dropdown-arrow" viewBox="0 0 53 32">
+      <title>dropdown-arrow</title>
+      <path class="path1" d="M26.631 31.968c-1.383 0-2.708-0.556-3.683-1.537l-20.914-20.967c-2.035-2.035-2.035-5.352 0-7.392 2.040-2.040 5.336-2.040 7.376 0l17.21 17.258 17.115-17.247c2.029-2.045 5.336-2.051 7.37-0.021 2.040 2.040 2.051 5.346 0.021 7.397l-20.797 20.962c-0.98 0.986-2.305 1.542-3.688 1.547h-0.011z"></path>
+    </symbol>
+    <symbol id="icon-next" viewBox="0 0 19 32">
+      <title>next</title>
+      <path class="path1" d="M19.079 15.923c0 0.849-0.335 1.662-0.932 2.262l-12.759 12.832c-1.241 1.247-3.257 1.247-4.498 0-1.244-1.251-1.244-3.277 0-4.524l10.503-10.563-10.496-10.5c-1.247-1.247-1.251-3.273-0.013-4.524 1.241-1.251 3.254-1.257 4.498-0.013l12.759 12.762c0.6 0.6 0.935 1.413 0.938 2.265v0.003z"></path>
+    </symbol>
+    <symbol id="icon-previous" viewBox="0 0 19 32">
+      <title>previous</title>
+      <path class="path1" d="M-0.032 16.029c0-0.851 0.339-1.667 0.938-2.269l12.864-12.87c1.251-1.254 3.286-1.254 4.538 0s1.251 3.283 0 4.538l-10.589 10.595 10.582 10.531c1.254 1.251 1.258 3.283 0.013 4.538-1.251 1.254-3.28 1.261-4.538 0.013l-12.861-12.8c-0.605-0.602-0.944-1.421-0.947-2.272v-0.003z"></path>
+    </symbol>
+    <symbol id="icon-heart" viewBox="0 0 39 32">
+      <title>heart</title>
+      <path class="path1" d="M28.273 0.013c-5.53 0-8.944 4.689-8.944 4.689s-3.414-4.689-8.944-4.689c-3.077 0-10.386 3.11-10.386 10.911 0 12.448 19.329 21.063 19.329 21.063s19.327-8.615 19.327-21.063c0-7.801-7.308-10.911-10.384-10.911z"></path>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 32 32">
+      <title>search</title>
+      <path class="path1" d="M31.28 31.481c-0.299 0.299-0.688 0.45-1.080 0.45-0.39 0-0.781-0.15-1.078-0.45l-7.638-7.672c-2.263 1.775-4.966 2.717-7.699 2.717-3.218 0-6.436-1.23-8.885-3.69-4.9-4.92-4.9-12.927 0-17.849 4.9-4.918 12.873-4.918 17.77 0 4.531 4.551 4.817 11.709 0.97 16.657l7.64 7.672c0.595 0.598 0.595 1.567 0 2.165zM20.514 7.155c-1.856-1.863-4.291-2.794-6.729-2.794s-4.873 0.931-6.729 2.794c-3.71 3.726-3.71 9.79 0 13.515 3.71 3.726 9.746 3.726 13.457 0 3.71-3.725 3.71-9.788 0-13.515z"></path>
+    </symbol>
+    <symbol id="icon-tick" viewBox="0 0 41 32">
+      <title>tick</title>
+      <path class="path1" d="M16.38 31.993l-16.38-17.288 5.969-6.301 10.411 10.99 18.367-19.388 5.972 6.301-24.339 25.686z"></path>
+    </symbol>
+    <symbol id="icon-facebook" viewBox="0 0 32 32">
+      <title>facebook</title>
+      <path class="path1" d="M30.208 0q0.75 0 1.271 0.521t0.521 1.271v28.416q0 0.75-0.521 1.271t-1.271 0.521h-8.083v-12.333h4.125l0.583-4.875h-4.708v-3.125q0-1.125 0.5-1.708t1.833-0.583h2.542v-4.333q-1.667-0.167-3.708-0.167-2.792 0-4.5 1.646t-1.708 4.646v3.625h-4.125v4.875h4.125v12.333h-15.292q-0.75 0-1.271-0.521t-0.521-1.271v-28.416q0-0.75 0.521-1.271t1.271-0.521h28.416z"></path>
+    </symbol>
+    <symbol id="icon-fancy" viewBox="0 0 24 32">
+      <title>fancy</title>
+      <path class="path1" d="M22.854 9.333q0-3.875-3.271-6.604t-7.854-2.729-7.833 2.729-3.25 6.604v12.458q0 0.75 0.688 1.312t1.646 0.562h6.042v6.042q0 0.958 0.792 1.625t1.917 0.667 1.938-0.667 0.813-1.625v-6.042h6.083q0.958 0 1.625-0.562t0.667-1.312v-12.458z"></path>
+    </symbol>
+    <symbol id="icon-google-plus" viewBox="0 0 41 32">
+      <title>google-plus</title>
+      <path class="path1" d="M12.995 14.142v4.456h7.37c-0.297 1.912-2.228 5.606-7.37 5.606-4.437 0-8.057-3.676-8.057-8.206s3.621-8.206 8.057-8.206c2.525 0 4.214 1.077 5.18 2.005l3.527-3.397c-2.265-2.117-5.198-3.397-8.707-3.397-7.185 0-12.996 5.811-12.996 12.996s5.811 12.996 12.996 12.996c7.5 0 12.476-5.272 12.476-12.698 0-0.854-0.092-1.504-0.204-2.153h-12.272zM40.844 14.142h-3.713v-3.713h-3.713v3.713h-3.713v3.713h3.713v3.713h3.713v-3.713h3.713z"></path>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 32 32">
+      <title>instagram</title>
+      <path class="path1" d="M15.994 2.886c4.273 0 4.775 0.019 6.464 0.095 1.562 0.070 2.406 0.33 2.971 0.552 0.749 0.292 1.283 0.635 1.841 1.194s0.908 1.092 1.194 1.841c0.216 0.565 0.483 1.41 0.552 2.971 0.076 1.689 0.095 2.19 0.095 6.464s-0.019 4.775-0.095 6.464c-0.070 1.562-0.33 2.406-0.552 2.971-0.292 0.749-0.635 1.283-1.194 1.841s-1.092 0.908-1.841 1.194c-0.565 0.216-1.41 0.483-2.971 0.552-1.689 0.076-2.19 0.095-6.464 0.095s-4.775-0.019-6.464-0.095c-1.562-0.070-2.406-0.33-2.971-0.552-0.749-0.292-1.283-0.635-1.841-1.194s-0.908-1.092-1.194-1.841c-0.216-0.565-0.483-1.41-0.552-2.971-0.076-1.689-0.095-2.19-0.095-6.464s0.019-4.775 0.095-6.464c0.070-1.562 0.33-2.406 0.552-2.971 0.292-0.749 0.635-1.283 1.194-1.841s1.092-0.908 1.841-1.194c0.565-0.216 1.41-0.483 2.971-0.552 1.689-0.083 2.19-0.095 6.464-0.095zM15.994 0.003c-4.343 0-4.889 0.019-6.597 0.095-1.702 0.076-2.864 0.349-3.879 0.743-1.054 0.406-1.943 0.959-2.832 1.848s-1.435 1.784-1.848 2.832c-0.394 1.016-0.667 2.178-0.743 3.886-0.076 1.702-0.095 2.248-0.095 6.59s0.019 4.889 0.095 6.597c0.076 1.702 0.349 2.864 0.743 3.886 0.406 1.054 0.959 1.943 1.848 2.832s1.784 1.435 2.832 1.848c1.016 0.394 2.178 0.667 3.886 0.743s2.248 0.095 6.597 0.095 4.889-0.019 6.597-0.095c1.702-0.076 2.864-0.349 3.886-0.743 1.054-0.406 1.943-0.959 2.832-1.848s1.435-1.784 1.848-2.832c0.394-1.016 0.667-2.178 0.743-3.886s0.095-2.248 0.095-6.597-0.019-4.889-0.095-6.597c-0.076-1.702-0.349-2.864-0.743-3.886-0.406-1.054-0.959-1.943-1.848-2.832s-1.784-1.435-2.832-1.848c-1.016-0.394-2.178-0.667-3.886-0.743-1.714-0.070-2.26-0.089-6.603-0.089v0zM15.994 7.781c-4.533 0-8.216 3.676-8.216 8.216s3.683 8.216 8.216 8.216 8.216-3.683 8.216-8.216-3.683-8.216-8.216-8.216zM15.994 21.33c-2.946 0-5.333-2.387-5.333-5.333s2.387-5.333 5.333-5.333c2.946 0 5.333 2.387 5.333 5.333s-2.387 5.333-5.333 5.333zM26.451 7.457c0 1.059-0.858 1.917-1.917 1.917s-1.917-0.858-1.917-1.917c0-1.059 0.858-1.917 1.917-1.917s1.917 0.858 1.917 1.917z"></path>
+    </symbol>
+    <symbol id="icon-pinterest" viewBox="0 0 32 32">
+      <title>pinterest</title>
+      <path class="path1" d="M16 0q3.25 0 6.208 1.271t5.104 3.417 3.417 5.104 1.271 6.208q0 4.333-2.146 8.021t-5.833 5.833-8.021 2.146q-2.375 0-4.542-0.625 1.208-1.958 1.625-3.458l1.125-4.375q0.417 0.792 1.542 1.396t2.375 0.604q2.5 0 4.479-1.438t3.063-3.937 1.083-5.625q0-3.708-2.854-6.437t-7.271-2.729q-2.708 0-4.958 0.917t-3.625 2.396-2.104 3.208-0.729 3.479q0 2.167 0.812 3.792t2.438 2.292q0.292 0.125 0.5 0.021t0.292-0.396q0.292-1.042 0.333-1.292 0.167-0.458-0.208-0.875-1.083-1.208-1.083-3.125 0-3.167 2.188-5.437t5.729-2.271q3.125 0 4.875 1.708t1.75 4.458q0 2.292-0.625 4.229t-1.792 3.104-2.667 1.167q-1.25 0-2.042-0.917t-0.5-2.167q0.167-0.583 0.438-1.5t0.458-1.563 0.354-1.396 0.167-1.25q0-1.042-0.542-1.708t-1.583-0.667q-1.292 0-2.167 1.188t-0.875 2.979q0 0.667 0.104 1.292t0.229 0.917l0.125 0.292q-1.708 7.417-2.083 8.708-0.333 1.583-0.25 3.708-4.292-1.917-6.938-5.875t-2.646-8.792q0-6.625 4.687-11.312t11.312-4.687z"></path>
+    </symbol>
+    <symbol id="icon-tumblr" viewBox="0 0 32 32">
+      <title>tumblr</title>
+      <path class="path1" d="M6.593 13.105h3.323v11.256q0 2.037 0.456 3.35 0.509 1.206 1.581 2.144 1.045 0.965 2.76 1.581 1.635 0.563 3.725 0.563 1.822 0 3.404-0.402 1.367-0.268 3.564-1.313v-5.038q-2.224 1.528-4.61 1.528-1.179 0-2.358-0.616-0.697-0.456-1.045-1.26-0.268-0.884-0.268-3.564v-8.228h7.236v-5.038h-7.236v-8.067h-4.342q-0.214 2.278-1.045 4.047-0.831 1.715-2.090 2.734-1.313 1.233-3.055 1.769v4.556z"></path>
+    </symbol>
+    <symbol id="icon-twitter" viewBox="0 0 32 32">
+      <title>twitter</title>
+      <path class="path1" d="M31.813 6.126q-1.348 1.988-3.235 3.37 0 0.135 0.034 0.421t0.034 0.421q0 2.629-0.775 5.257t-2.359 5.021-3.758 4.246-5.223 2.966-6.555 1.112q-5.459 0-9.975-2.932 0.944 0.067 1.55 0.067 4.55 0 8.122-2.763-2.123-0.034-3.791-1.297t-2.342-3.252q0.573 0.135 1.247 0.135 0.91 0 1.719-0.27-2.258-0.472-3.741-2.258t-1.483-4.111v-0.067q1.281 0.674 2.932 0.741-1.314-0.876-2.089-2.308t-0.775-3.084q0-1.685 0.843-3.303 2.46 3.067 5.948 4.836t7.566 1.971q-0.236-0.842-0.236-1.483 0-2.696 1.921-4.6t4.684-1.904q1.348 0 2.595 0.539t2.123 1.517q2.224-0.438 4.145-1.584-0.708 2.292-2.864 3.606 2.056-0.27 3.741-1.011z"></path>
+    </symbol>
+    <symbol id="icon-vimeo" viewBox="0 0 32 32">
+      <title>vimeo</title>
+      <path class="path1" d="M0 9.393l1.511 2.023q2.1-1.562 2.535-1.562 1.664 0 3.098 5.301 0.384 1.46 1.255 4.75t1.357 5.057q1.895 5.301 4.763 5.301 4.558 0 11.062-8.757 6.376-8.322 6.606-13.162v-0.563q0-5.89-4.712-6.043h-0.358q-6.325 0-8.706 7.759 1.383-0.589 2.407-0.589 2.177 0 2.177 2.253 0 0.282-0.026 0.589-0.154 1.818-2.151 4.968-2.049 3.303-3.047 3.303-1.332 0-2.356-5.019-0.307-1.178-1.306-7.605-0.435-2.766-1.613-4.097-1.024-1.152-2.561-1.178-0.205 0-0.435 0.026-1.613 0.154-4.788 2.945-1.639 1.536-4.712 4.302z"></path>
+    </symbol>
+    <symbol id="icon-rss" viewBox="0 0 32 32">
+      <title>rss</title>
+      <path class="path1" d="M7.253 24.736c0.774 0.774 1.246 1.824 1.25 2.993-0.004 1.167-0.476 2.219-1.248 2.989l-0.002 0.002c-0.774 0.77-1.83 1.239-3.006 1.239-1.173 0-2.227-0.471-3.002-1.242-0.77-0.77-1.246-1.82-1.246-2.989s0.476-2.221 1.246-2.995v0.002c0.774-0.772 1.828-1.246 3.002-1.246 1.175 0 2.231 0.476 3.006 1.246zM7.253 24.734v0.002c0.002 0 0.002 0 0.002 0l-0.002-0.002zM1.246 30.72c0 0 0 0 0-0.002 0 0 0 0 0 0v0.002zM0.004 10.882v6.11c3.987 0.002 7.761 1.568 10.586 4.397 2.822 2.818 4.382 6.598 4.388 10.601h0.002v0.011h6.135c-0.004-5.82-2.37-11.093-6.195-14.921s-9.097-6.195-14.916-6.197zM0.015 0v6.108c14.259 0.011 25.85 11.62 25.86 25.892h6.125c-0.004-8.821-3.59-16.813-9.385-22.611-5.796-5.796-13.783-9.385-22.601-9.389z"></path>
+    </symbol>
+    <symbol id="icon-youtube" viewBox="0 0 33 32">
+      <title>youtube</title>
+      <path class="path1" d="M0 25.693q0 1.997 1.318 3.395t3.209 1.398h24.259q1.891 0 3.209-1.398t1.318-3.395v-19.306q0-1.997-1.331-3.435t-3.195-1.438h-24.259q-1.864 0-3.195 1.438t-1.331 3.435v19.306zM12.116 22.205v-12.329q0-0.186 0.107-0.293 0.080-0.027 0.133-0.027l0.133 0.027 11.61 6.178q0.107 0.107 0.107 0.266 0 0.107-0.107 0.213l-11.61 6.178q-0.053 0.053-0.107 0.053-0.107 0-0.16-0.053-0.107-0.107-0.107-0.213z"></path>
+    </symbol>
+    <symbol id="icon-lock" viewBox="0 0 23 32">
+      <title>lock</title>
+      <path class="path1" d="M21.986 12.829h-1.579v-3.908c0-4.929-4.010-8.94-8.934-8.94-4.927 0-8.934 4.010-8.934 8.94v3.908h-1.581c-0.509 0-0.925 0.415-0.925 0.925v17.346c0 0.509 0.415 0.925 0.925 0.925h21.029c0.512 0 0.925-0.415 0.925-0.925v-17.346c0-0.509-0.413-0.925-0.925-0.925zM12.912 23.385v3.694c0 0.322-0.26 0.584-0.582 0.584h-1.716c-0.322 0-0.584-0.263-0.584-0.584v-3.694c-0.638-0.45-1.053-1.195-1.053-2.037 0-1.378 1.118-2.496 2.496-2.496s2.493 1.118 2.493 2.496c0 0.842-0.415 1.587-1.053 2.037zM16.139 12.829h-9.336v-3.908c0-2.576 2.093-4.672 4.669-4.672 2.573 0 4.667 2.096 4.667 4.672v3.908z"></path>
+    </symbol>
+    <symbol id="icon-video-play" viewBox="0 0 32 32">
+      <title>video-play</title>
+      <path class="path1" d="M0 0v32h32v-32h-32zM30.609 30.609h-29.217v-29.217h29.217v29.217zM12.522 10.435v11.13l7.652-5.565z"></path>
+    </symbol>
+    <symbol id="icon-sale" viewBox="0 0 24 24">
+      <title>sale</title>
+      <path d="M22.707 12.293l-11-11A1.002 1.002 0 0 0 11 1H2a1 1 0 0 0-1 1v9c0 .265.105.52.293.707l11 11a.997.997 0 0 0 1.414 0l9-9a.999.999 0 0 0 0-1.414zM7 9a2 2 0 1 1-.001-3.999A2 2 0 0 1 7 9zm6 8.414L8.586 13 10 11.586 14.414 16 13 17.414zm3-3L11.586 10 13 8.586 17.414 13 16 14.414z" fill="currentColor"></path>
+    </symbol>
+  </defs>
+</svg><div id="shopify-section-popup" class="shopify-section">
+</div><div class="page__overlay"></div>
+
+    <div class="page__container page__container--secondary"><div id="shopify-section-announcement" class="shopify-section shopify-section__announcement-bar">
+<div class="announcement-bar"><div class="container">
+        <span class="announcement-bar__content">FREE SHIPPING TO US FOR ORDERS OVER 24$ BY USPS - 21$ FLAT RATE SHIPPING BY FEDEX WORLDWIDE</span>
+      </div></div><style>
+      .announcement-bar {
+        color: #ffffff;
+        background: #0c0c0d;
+      }
+    </style></div><div id="shopify-section-header" class="shopify-section shopify-section__header">
+
+<nav class="sidebar-nav" tabindex="-1">
+  <ul class="sidebar-nav__links list--unstyled"><li><a href="/" class="sidebar-nav__link sidebar-nav__link--level-1">Home</a></li><li><a href="/pages/customizer" class="sidebar-nav__link sidebar-nav__link--has-sub-links sidebar-nav__link--level-1">
+            Create Your Product
+
+            <div class="plus-button-container" data-action="toggle-mobile-sub-menu" aria-haspopup="true" aria-expanded="true">
+              <span class="plus-button plus-button--active"></span>
+            </div>
+          </a>
+
+          <ul class="sidebar-nav__sub-links sidebar-nav__sub-links--visible list--unstyled"><li><a href="https://www.hafoof.com/pages/customizer?departmentId=1" class="sidebar-nav__link sidebar-nav__link--level-2">Men</a></li><li><a href="https://www.hafoof.com/pages/customizer?departmentId=2" class="sidebar-nav__link sidebar-nav__link--level-2">Women</a></li><li><a href="https://www.hafoof.com/pages/customizer?departmentId=3" class="sidebar-nav__link sidebar-nav__link--level-2">Kids &amp; Babies</a></li><li><a href="https://www.hafoof.com/pages/customizer?departmentId=4" class="sidebar-nav__link sidebar-nav__link--level-2">Accessories</a></li></ul></li><li><a href="/pages/about-us" class="sidebar-nav__link sidebar-nav__link--has-sub-links sidebar-nav__link--level-1">
+            About Us
+
+            <div class="plus-button-container" data-action="toggle-mobile-sub-menu" aria-haspopup="true" aria-expanded="true">
+              <span class="plus-button plus-button--active"></span>
+            </div>
+          </a>
+
+          <ul class="sidebar-nav__sub-links sidebar-nav__sub-links--visible list--unstyled"><li><a href="/pages/about-us" class="sidebar-nav__link sidebar-nav__link--level-2">About Us</a></li><li><a href="/pages/contact-us" class="sidebar-nav__link sidebar-nav__link--level-2">Contact Us</a></li><li><a href="/policies/terms-of-service" class="sidebar-nav__link sidebar-nav__link--level-2">Terms of Service</a></li><li><a href="/policies/privacy-policy" class="sidebar-nav__link sidebar-nav__link--level-2">Privacy Policy</a></li><li><a href="/policies/refund-policy" class="sidebar-nav__link sidebar-nav__link--level-2">Refund Policy</a></li><li><a href="/policies/shipping-policy" class="sidebar-nav__link sidebar-nav__link--level-2">Shipping Policy</a></li><li><a href="http://hafoof.returnscenter.com" class="sidebar-nav__link sidebar-nav__link--level-2">Returns</a></li><li><a href="http://hafoof.aftership.com" class="sidebar-nav__link sidebar-nav__link--level-2">Track Your Shipment</a></li></ul></li><li><a href="/account/login" class="sidebar-nav__link sidebar-nav__link--level-1">Login</a></li><li>
+        <span class="sidebar-nav__currency">
+          Currency
+
+<div class="styled-select currency-selector">
+<svg class="icon icon-dropdown-arrow">
+  <use xlink:href="#icon-dropdown-arrow"></use>
+</svg><select class="currency-selector__select"><option value="USD" selected="selected">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="JPY">JPY</option><option value="CHF">CHF</option><option value="CAD">CAD</option><option value="AUD">AUD</option></select>
+</div></span>
+      </li></ul>
+
+  
+</nav>
+<form action="/cart" method="post" novalidate class="mini-cart" tabindex="-1" data-cart-item-count="0">
+  <div class="mini-cart__inner mini-cart__inner--centered"><div class="mini-cart__empty-state">
+        <p>Your cart is empty</p>
+        <a class="button button--primary button--full" href="">Start shopping</a>
+      </div></div>
+</form>
+<div class="header-search">
+  <div class="header-search__form-wrapper">
+    <div class="container">
+      <form action="/search" method="GET" class="header-search__form">
+        
+<svg class="icon icon-search">
+  <use xlink:href="#icon-search"></use>
+</svg>
+        <input type="hidden" name="type" value="product">
+        <div class="header-search__input-wrapper">
+          <input class="header-search__input" type="search" name="q" autocomplete="off" autocorrect="off" aria-label="Search..." placeholder="Search...">
+        </div>
+        <input class="visually-hidden" type="submit">
+        <button class="header-search__close" data-action="close-search">
+<svg class="icon icon-cross">
+  <use xlink:href="#icon-cross"></use>
+</svg></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="header-search__results-wrapper">
+  </div>
+
+  <script id="search-results-template" type="text/template7">
+    <div class="container">
+      {{#if is_loading}}
+        <div class="header-search__results">
+          <div class="header-search__spinner-container">
+            <span class="header-search__spinner"></span>
+          </div>
+        </div>
+      {{else}}
+        {{#unless split_search}}
+          <div class="header-search__results">
+            <p class="header-search__category text--uppercase">Products</p>
+
+            
+              {{#if has_results}}
+                <ul class="header-search__products grid">
+                  {{#each results}}
+                    <li class="grid__cell 1/3--handheld-and-up 1/4--desk">
+                      <div class="product-item product-item--push">
+                        {{#if on_sale}}
+                          <div class="product-item__labels labels"><span class="label label--on-sale">{{@root.on_sale_label}}</span></div>
+                        {{/if}}
+
+                        <figure class="product-item__image-container">
+                          <a href="{{url}}" class="product-item__link">
+                            <img class="product-item__image " src="{{image}}" alt="{{image_alt}}">
+                          </a>
+                        </figure>
+
+                        <div class="product-item__info">
+                          <h3 class="product-item__title">
+                            <a href="{{url}}" class="link">{{title}}</a>
+                          </h3>
+
+                          {{#if on_sale#}}
+                            <span class="product-item__price product-item__price--new" data-money-convertible>{{price}}</span>
+                            <span class="product-item__price product-item__price--old" data-money-convertible>{{compare_at_price}}</span>
+                          {{else}}
+                            <span class="product-item__price product-item__price--new" data-money-convertible>{{price}}</span>
+                          {{/if}}
+                        </div>
+                      </div>
+                    </li>
+                  {{/each}}
+                </ul>
+
+                <a href="{{results_url}}" class="header-search__see-more button button--secondary" data-results-count="{{results_count}}">{{results_label}}</a>
+              {{else}}
+                <p class="header-search__no-results h4">{{results_label}}</p>
+              {{/if}}
+            
+          </div>
+        {{else}}
+          <div class="header-search__results grid grid--huge">
+            <div class="grid__cell 3/5--handheld 4/6--lap 3/4--desk">
+              <p class="header-search__category text--uppercase">Products</p>
+
+              
+                {{#if has_products_results}}
+                  <ul class="header-search__products grid">
+                    {{#each products.results}}
+                      <li class="grid__cell 1/2--handheld 1/3--lap 1/4--desk">
+                        <div class="product-item product-item--push">
+                          {{#if on_sale}}
+                            <div class="product-item__labels labels"><span class="label label--on-sale">{{@root.on_sale_label}}</span></div>
+                          {{/if}}
+
+                          <figure class="product-item__image-container">
+                            <a href="{{url}}" class="product-item__link">
+                              <img class="product-item__image " src="{{image}}" alt="{{image_alt}}">
+                            </a>
+                          </figure>
+
+                          <div class="product-item__info">
+                            <h3 class="product-item__title">
+                              <a href="{{url}}" class="link">{{title}}</a>
+                            </h3>
+
+                            {{#if on_sale#}}
+                              <span class="product-item__price product-item__price--new" data-money-convertible>{{price}}</span>
+                              <span class="product-item__price product-item__price--old" data-money-convertible>{{compare_at_price}}</span>
+                            {{else}}
+                              <span class="product-item__price product-item__price--new" data-money-convertible>{{price}}</span>
+                            {{/if}}
+                          </div>
+                        </div>
+                      </li>
+                    {{/each}}
+                  </ul>
+
+                  <a href="{{products.results_url}}" class="header-search__see-more button button--secondary" data-results-count="{{products.results_count}}">{{products.results_label}}</a>
+                {{else}}
+                  <p class="header-search__no-results h4">{{products.results_label}}</p>
+                {{/if}}
+              
+            </div>
+
+            <div class="grid__cell 2/5--handheld 2/6--lap 1/4--desk">
+              
+                <p class="header-search__category text--uppercase">Pages &amp; Journal</p>
+              
+
+              
+                {{#if has_others_results}}
+                  <ul class="header-search__pages list--unstyled">
+                    {{#each others.results}}
+                      <li>
+                        <a href="{{url}}" class="header-search__page link link--secondary link--effect">{{title}}</a>
+                      </li>
+                    {{/each}}
+                  </ul>
+
+                  <a href="{{others.results_url}}" class="header-search__see-more button button--secondary" data-results-count="{{others.results_count}}">{{others.results_label}}</a>
+                {{else}}
+                  <p class="header-search__no-results h4">{{others.results_label}}</p>
+                {{/if}}
+              
+            </div>
+          </div>
+        {{/unless}}
+      {{/if}}
+    </div>
+  </script>
+</div><header class="header header--tall ">
+    <div class="container">
+      <div class="header__inner">
+        <button class="header__nav-toggle hidden-desk" data-action="toggle-mobile-sidebar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+<nav class="header__main-nav ">
+    <ul class="header__links list--unstyled"><li class="header__link "  tabindex>
+          <a href="/" class="link">Home </a></li><li class="header__link header__link--need-extra-space" aria-haspopup="true" tabindex>
+          <a href="/pages/customizer" class="link">Create Your Product 
+<svg class="icon icon-dropdown-arrow">
+  <use xlink:href="#icon-dropdown-arrow"></use>
+</svg></a><div class="nav-dropdown nav-dropdown--first"><div class="nav-dropdown__item">
+                    <a href="https://www.hafoof.com/pages/customizer?departmentId=1" class="nav-dropdown__link" >
+                      Men 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="https://www.hafoof.com/pages/customizer?departmentId=2" class="nav-dropdown__link" >
+                      Women 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="https://www.hafoof.com/pages/customizer?departmentId=3" class="nav-dropdown__link" >
+                      Kids &amp; Babies 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="https://www.hafoof.com/pages/customizer?departmentId=4" class="nav-dropdown__link" >
+                      Accessories 
+                    </a></div></div></li><li class="header__link header__link--need-extra-space" aria-haspopup="true" tabindex>
+          <a href="/pages/about-us" class="link">About Us 
+<svg class="icon icon-dropdown-arrow">
+  <use xlink:href="#icon-dropdown-arrow"></use>
+</svg></a><div class="nav-dropdown nav-dropdown--first"><div class="nav-dropdown__item">
+                    <a href="/pages/about-us" class="nav-dropdown__link" >
+                      About Us 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="/pages/contact-us" class="nav-dropdown__link" >
+                      Contact Us 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="/policies/terms-of-service" class="nav-dropdown__link" >
+                      Terms of Service 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="/policies/privacy-policy" class="nav-dropdown__link" >
+                      Privacy Policy 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="/policies/refund-policy" class="nav-dropdown__link" >
+                      Refund Policy 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="/policies/shipping-policy" class="nav-dropdown__link" >
+                      Shipping Policy 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="http://hafoof.returnscenter.com" class="nav-dropdown__link" >
+                      Returns 
+                    </a></div><div class="nav-dropdown__item">
+                    <a href="http://hafoof.aftership.com" class="nav-dropdown__link" >
+                      Track Your Shipment 
+                    </a></div></div></li></ul>
+  </nav><h1 class="header__logo header__logo--image header__logo--centered">
+    <a class="header__logo-link" href="https://www.hafoof.com"><img class="header__logo-image header__logo-image--desktop "
+             src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/400dpiLogo_3981d009-21c6-4e8d-8cb8-7c6b9a793952_135x.png?v=1589814560"
+             srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/400dpiLogo_3981d009-21c6-4e8d-8cb8-7c6b9a793952_135x.png?v=1589814560 1x, //cdn.shopify.com/s/files/1/0264/7595/4260/files/400dpiLogo_3981d009-21c6-4e8d-8cb8-7c6b9a793952_135x@2x.png?v=1589814560 2x"
+             alt="HAFOOF custom T-shirts"></a>
+  </h1>
+<nav class="header__secondary-nav">
+          <ul class="header__links list--unstyled"><li class="header__link hidden-pocket">
+<div class="styled-select currency-selector">
+<svg class="icon icon-dropdown-arrow">
+  <use xlink:href="#icon-dropdown-arrow"></use>
+</svg><select class="currency-selector__select"><option value="USD" selected="selected">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="JPY">JPY</option><option value="CHF">CHF</option><option value="CAD">CAD</option><option value="AUD">AUD</option></select>
+</div></li><li class="header__link hidden-pocket"><a href="/account/login" class="link">Login</a></li><li class="header__link hidden-pocket">
+              <a href="/cart" class="header__cart-count-wrapper link" data-action="toggle-mini-cart">
+                Cart
+                <span class="header__cart-count">0</span>
+              </a>
+            </li>
+
+            <li class="header__link">
+              <a href="/search" class="link" aria-label="Search" data-action="open-search">
+<svg class="icon icon-search">
+  <use xlink:href="#icon-search"></use>
+</svg></a>
+            </li>
+
+            <li class="header__link hidden-lap-and-up">
+              <a href="/cart" aria-label="Cart" data-action="toggle-mini-cart">
+<svg class="icon icon-cart">
+  <use xlink:href="#icon-cart"></use>
+</svg><span class="header__cart-count">0</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header><style>
+  .header__logo-image {
+    max-width: 135px;
+  }
+</style>
+
+</div><main id="main" class="main" role="main">
+        
+<!-- BEGIN content_for_index --><div id="shopify-section-slideshow" class="shopify-section shopify-section__slideshow">
+<div class="slideshow-section slideshow-section--dual section section-slideshow" data-slideshow-type="dual"><div class="container">
+      <div class="dual-slideshow"
+           data-autoplay="true"
+           data-cycle-speed="3000"><div class="slideshow slideshow--anchor"><div class="slideshow__slide  slideshow__slide--image"
+                   data-slide-type="image"
+                   data-slide-index="1"
+                   >
+                <div class="slideshow__media-container"><img class="hide-no-js slideshow__media lazyload image--fade-in"
+                           data-src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_1300x875.progressive.png.jpg?v=1588460670"
+                           data-srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_650x430.progressive.png.jpg?v=1588460670 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_1300x875.progressive.png.jpg?v=1588460670 1300w"
+                           alt="">
+
+                      <noscript>
+                        <img class="slideshow__media"
+                             src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_1300x875.progressive.png.jpg?v=1588460670"
+                             srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_650x430.progressive.png.jpg?v=1588460670 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_1300x875.progressive.png.jpg?v=1588460670 1300w"
+                             alt="">
+                      </noscript></div>
+              </div><div class="slideshow__slide slideshow__slide--active slideshow__slide--image"
+                   data-slide-type="image"
+                   data-slide-index="2"
+                   >
+                <div class="slideshow__media-container"><img class="hide-no-js slideshow__media lazyload image--fade-in"
+                           data-src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_1300x875.progressive.png.jpg?v=1590902266"
+                           data-srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_650x430.progressive.png.jpg?v=1590902266 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_1300x875.progressive.png.jpg?v=1590902266 1300w"
+                           alt="">
+
+                      <noscript>
+                        <img class="slideshow__media"
+                             src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_1300x875.progressive.png.jpg?v=1590902266"
+                             srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_650x430.progressive.png.jpg?v=1590902266 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_1300x875.progressive.png.jpg?v=1590902266 1300w"
+                             alt="">
+                      </noscript></div>
+              </div><div class="slideshow__slide  slideshow__slide--image"
+                   data-slide-type="image"
+                   data-slide-index="3"
+                   >
+                <div class="slideshow__media-container"><img class="hide-no-js slideshow__media lazyload image--fade-in"
+                           data-src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_1300x875.progressive.jpg?v=1568171000"
+                           data-srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_650x430.progressive.jpg?v=1568171000 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_1300x875.progressive.jpg?v=1568171000 1300w"
+                           alt="">
+
+                      <noscript>
+                        <img class="slideshow__media"
+                             src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_1300x875.progressive.jpg?v=1568171000"
+                             srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_650x430.progressive.jpg?v=1568171000 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_1300x875.progressive.jpg?v=1568171000 1300w"
+                             alt="">
+                      </noscript></div>
+              </div><div class="slideshow__slide-count">
+              <span class="slideshow__current-slide">1</span>
+              <span class="slideshow__total-slides">/ 3</span>
+            </div>
+          </div><div class="slideshow slideshow--main"><div class="slideshow__nav">
+              <button class="slideshow__nav-button slideshow__nav-prev" data-action="previous-slide">
+<svg class="icon icon-arrow-left">
+  <use xlink:href="#icon-arrow-left"></use>
+</svg></button>
+              <button class="slideshow__nav-button slideshow__nav-next" data-action="next-slide">
+<svg class="icon icon-arrow-right">
+  <use xlink:href="#icon-arrow-right"></use>
+</svg></button>
+            </div>
+
+            <div class="slideshow__slide-count">
+              <span class="slideshow__current-slide">1</span>
+              <span class="slideshow__total-slides">/ 3</span>
+            </div><div class="slideshow__slide slideshow__slide--active slideshow__slide--image"
+                 data-slide-type="image"
+                 data-slide-index="1"
+                 >
+              <div class="slideshow__content"><a href="https://www.hafoof.com/pages/customizer?panel=upload" class="slideshow__button button button--secondary">Upload your image</a></div>
+
+              <div class="slideshow__media-container"><img class="hide-no-js slideshow__media lazyload image--fade-in"
+                         data-src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_1300x875.progressive.png.jpg?v=1588460670"
+                         data-srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_650x430.progressive.png.jpg?v=1588460670 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_1300x875.progressive.png.jpg?v=1588460670 1300w"
+                         sizes="85vw">
+
+                    <noscript>
+                      <img class="slideshow__media"
+                           src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_1300x875.progressive.png.jpg?v=1588460670"
+                           srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_650x430.progressive.png.jpg?v=1588460670 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/shirt_1300x875.progressive.png.jpg?v=1588460670 1300w"
+                           sizes="85vw">
+                    </noscript></div>
+            </div><div class="slideshow__slide  slideshow__slide--image"
+                 data-slide-type="image"
+                 data-slide-index="2"
+                 >
+              <div class="slideshow__content"><a href="https://www.hafoof.com/pages/customizer?panel=designs" class="slideshow__button button button--secondary">Select from our +50K designs library</a></div>
+
+              <div class="slideshow__media-container"><img class="hide-no-js slideshow__media lazyload image--fade-in"
+                         data-src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_1300x875.progressive.png.jpg?v=1590902266"
+                         data-srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_650x430.progressive.png.jpg?v=1590902266 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_1300x875.progressive.png.jpg?v=1590902266 1300w"
+                         sizes="85vw">
+
+                    <noscript>
+                      <img class="slideshow__media"
+                           src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_1300x875.progressive.png.jpg?v=1590902266"
+                           srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_650x430.progressive.png.jpg?v=1590902266 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/Designs_853a0562-2eb4-42b1-af23-0c9642a06f82_1300x875.progressive.png.jpg?v=1590902266 1300w"
+                           sizes="85vw">
+                    </noscript></div>
+            </div><div class="slideshow__slide  slideshow__slide--image"
+                 data-slide-type="image"
+                 data-slide-index="3"
+                 >
+              <div class="slideshow__content"><a href="https://www.hafoof.com/pages/customizer?panel=productTypes" class="slideshow__button button button--secondary">Choose from our diverse range of 100+ products</a></div>
+
+              <div class="slideshow__media-container"><img class="hide-no-js slideshow__media lazyload image--fade-in"
+                         data-src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_1300x875.progressive.jpg?v=1568171000"
+                         data-srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_650x430.progressive.jpg?v=1568171000 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_1300x875.progressive.jpg?v=1568171000 1300w"
+                         sizes="85vw">
+
+                    <noscript>
+                      <img class="slideshow__media"
+                           src="//cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_1300x875.progressive.jpg?v=1568171000"
+                           srcset="//cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_650x430.progressive.jpg?v=1568171000 650w, //cdn.shopify.com/s/files/1/0264/7595/4260/files/tshirts_1300x875.progressive.jpg?v=1568171000 1300w"
+                           sizes="85vw">
+                    </noscript></div>
+            </div></div>
+      </div>
+    </div></div>
+
+</div><div id="shopify-section-image-with-text-overlay" class="shopify-section shopify-section__promotion">
+<section class="section section-image-with-text-overlay promotion" style="background: #000000">
+  
+
+  <div class="promotion__overlay" style="background-color: #000000"></div>
+
+  <div class="container"><p class="promotion__text h3" style="color: #ffffff">Capitalize on our library of +50K free designs and choose from our diverse range of 100+ products. Create a custom product using your own image.</p></div>
+</section>
+
+</div><div id="shopify-section-1590894345222" class="shopify-section shopify-section__instagram">
+<section class="section section-1590894345222"><div class="container">
+      <h2 class="section__title h3">Follow us on Instagram</h2>
+    </div><div id="instafeed" class="instagram-feed" data-access-token="18322959262.6a7999e.bf3ddd56f9c347bdb5c3f11e84c08a23"></div></section>
+
+</div><!-- END content_for_index -->
+      </main>
+		<div id='vnavs-wrp-el' class='vnavs-wrp-el'></div><script>(function(i,s,o,g,r,a,m){i['VNAObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=true;a.type='text/javascript';a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','https://avsv1.varinode.com/avjs.php?app_id=6f13c23e061c4335bc14d9066437c31b','vna');</script>	<div id="shopify-section-newsletter" class="shopify-section shopify-section__newsletter">
+<aside class="newsletter">
+    <div class="container">
+      <div class="newsletter__inner">
+
+        <div class="newsletter__cta">Subscribe to our newsletter:
+<div class="newsletter__notice">
+                <p>Receive updates about the new products, sales &amp; receive our gifts.</p>
+              </div></div>
+
+        <form method="post" action="/contact#shopify-section-newsletter" id="shopify-section-newsletter" accept-charset="UTF-8" class="newsletter__form"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="contact[tags]" value="newsletter">
+
+              <div class="input-group">
+                <input class="input-group__field input-group__field--expand form__input" type="email" name="contact[email]" aria-label="Enter your e-mail" placeholder="Enter your e-mail" required="required">
+                <input class="input-group__submit button button--secondary" type="submit" value="Subscribe"></div></form>
+      </div>
+    </div>
+  </aside></div><div id="shopify-section-footer" class="shopify-section shopify-section__footer">
+<div class="footer">
+  <div class="container">
+    <div class="footer__content grid grid--large"><div class="footer__block grid__cell 1/2--handheld 1/3--lap 1/4--desk" >
+              <h2 class="footer__title text--uppercase">About the shop</h2>
+
+              <div class="footer__text rte">
+                <p><strong>Hafoof</strong> is your creative platform for custom T-shirts and custom clothing. You can explore our easy to use Customize Tool and make your own T-shirt or other personalized clothing products to spread your unique message.&nbsp;</p>
+              </div></div><div class="footer__block grid__cell 1/2--handheld 1/3--lap 1/4--desk" >
+              <h2 class="footer__title text--uppercase">Registration</h2>
+
+              <div class="footer__text rte">
+                <p><span style="text-decoration: none;">Hafoof Online Store&nbsp;is owned by Hadeel E-marketing, Registered in Saudi Arabia, Commercial register number&nbsp;</span><span style="text-decoration: none;">2050128114</span><span style="text-decoration: none;">&nbsp;</span></p>
+              </div></div><div class="footer__block grid__cell 1/2--handheld 1/3--lap 1/4--desk" ><h2 class="footer__title text--uppercase">About Us</h2><ul class="footer__links list--unstyled"><li class="footer__link"><a href="/pages/contact-us" class="link">Contact Us</a></li><li class="footer__link"><a href="/pages/shipping" class="link">Shipping</a></li><li class="footer__link"><a href="/pages/shipping" class="link">Shipping Policy</a></li><li class="footer__link"><a href="/policies/refund-policy" class="link">Refund Policy</a></li><li class="footer__link"><a href="/policies/privacy-policy" class="link">Privacy Policy</a></li><li class="footer__link"><a href="/policies/terms-of-service" class="link">Terms of Service</a></li><li class="footer__link"><a href="https://hafoof.returnscenter.com/" class="link">Return Scenter</a></li><li class="footer__link"><a href="https://hafoof.aftership.com/" class="link">Track Your Shipment</a></li></ul></div><div class="footer__block grid__cell 1/2--handheld 1/3--lap 1/4--desk" >
+              <h2 class="footer__title text--uppercase">Contact</h2>
+              <p><a href="mailto:info@hafoof.com" class="link">info@hafoof.com</a></p>
+            </div><div class="footer__block grid__cell 1/2--handheld 1/3--lap 1/4--desk" ><h2 class="footer__title text--uppercase"></h2></div></div>
+
+    <div class="footer__copyright">
+      <a href="https://www.hafoof.com" class="link">© HAFOOF custom T-shirts</a> / <a target="_blank" rel="nofollow" href="https://www.shopify.com?utm_campaign=poweredby&amp;utm_medium=shopify&amp;utm_source=onlinestore">Powered by Shopify</a>
+<ul class="footer__payment-methods list--unstyled"><li class="footer__payment-method">
+              <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-american_express"><title id="pi-american_express">American Express</title><g fill="none"><path fill="#000" d="M35,0 L3,0 C1.3,0 0,1.3 0,3 L0,21 C0,22.7 1.4,24 3,24 L35,24 C36.7,24 38,22.7 38,21 L38,3 C38,1.3 36.6,0 35,0 Z" opacity=".07"/><path fill="#006FCF" d="M35,1 C36.1,1 37,1.9 37,3 L37,21 C37,22.1 36.1,23 35,23 L3,23 C1.9,23 1,22.1 1,21 L1,3 C1,1.9 1.9,1 3,1 L35,1"/><path fill="#FFF" d="M8.971,10.268 L9.745,12.144 L8.203,12.144 L8.971,10.268 Z M25.046,10.346 L22.069,10.346 L22.069,11.173 L24.998,11.173 L24.998,12.412 L22.075,12.412 L22.075,13.334 L25.052,13.334 L25.052,14.073 L27.129,11.828 L25.052,9.488 L25.046,10.346 L25.046,10.346 Z M10.983,8.006 L14.978,8.006 L15.865,9.941 L16.687,8 L27.057,8 L28.135,9.19 L29.25,8 L34.013,8 L30.494,11.852 L33.977,15.68 L29.143,15.68 L28.065,14.49 L26.94,15.68 L10.03,15.68 L9.536,14.49 L8.406,14.49 L7.911,15.68 L4,15.68 L7.286,8 L10.716,8 L10.983,8.006 Z M19.646,9.084 L17.407,9.084 L15.907,12.62 L14.282,9.084 L12.06,9.084 L12.06,13.894 L10,9.084 L8.007,9.084 L5.625,14.596 L7.18,14.596 L7.674,13.406 L10.27,13.406 L10.764,14.596 L13.484,14.596 L13.484,10.661 L15.235,14.602 L16.425,14.602 L18.165,10.673 L18.165,14.603 L19.623,14.603 L19.647,9.083 L19.646,9.084 Z M28.986,11.852 L31.517,9.084 L29.695,9.084 L28.094,10.81 L26.546,9.084 L20.652,9.084 L20.652,14.602 L26.462,14.602 L28.076,12.864 L29.624,14.602 L31.499,14.602 L28.987,11.852 L28.986,11.852 Z"/></g></svg>
+
+            </li><li class="footer__payment-method">
+              <svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-master"><title id="pi-master">Mastercard</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><circle fill="#EB001B" cx="15" cy="12" r="7"/><circle fill="#F79E1B" cx="23" cy="12" r="7"/><path fill="#FF5F00" d="M22 12c0-2.4-1.2-4.5-3-5.7-1.8 1.3-3 3.4-3 5.7s1.2 4.5 3 5.7c1.8-1.2 3-3.3 3-5.7z"/></svg>
+            </li><li class="footer__payment-method">
+              <svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" width="38" height="24" role="img" aria-labelledby="pi-paypal"><title id="pi-paypal">PayPal</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path fill="#003087" d="M23.9 8.3c.2-1 0-1.7-.6-2.3-.6-.7-1.7-1-3.1-1h-4.1c-.3 0-.5.2-.6.5L14 15.6c0 .2.1.4.3.4H17l.4-3.4 1.8-2.2 4.7-2.1z"/><path fill="#3086C8" d="M23.9 8.3l-.2.2c-.5 2.8-2.2 3.8-4.6 3.8H18c-.3 0-.5.2-.6.5l-.6 3.9-.2 1c0 .2.1.4.3.4H19c.3 0 .5-.2.5-.4v-.1l.4-2.4v-.1c0-.2.3-.4.5-.4h.3c2.1 0 3.7-.8 4.1-3.2.2-1 .1-1.8-.4-2.4-.1-.5-.3-.7-.5-.8z"/><path fill="#012169" d="M23.3 8.1c-.1-.1-.2-.1-.3-.1-.1 0-.2 0-.3-.1-.3-.1-.7-.1-1.1-.1h-3c-.1 0-.2 0-.2.1-.2.1-.3.2-.3.4l-.7 4.4v.1c0-.3.3-.5.6-.5h1.3c2.5 0 4.1-1 4.6-3.8v-.2c-.1-.1-.3-.2-.5-.2h-.1z"/></svg>
+            </li><li class="footer__payment-method">
+              <svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-labelledby="pi-visa"><title id="pi-visa">Visa</title><path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"/><path d="M28.3 10.1H28c-.4 1-.7 1.5-1 3h1.9c-.3-1.5-.3-2.2-.6-3zm2.9 5.9h-1.7c-.1 0-.1 0-.2-.1l-.2-.9-.1-.2h-2.4c-.1 0-.2 0-.2.2l-.3.9c0 .1-.1.1-.1.1h-2.1l.2-.5L27 8.7c0-.5.3-.7.8-.7h1.5c.1 0 .2 0 .2.2l1.4 6.5c.1.4.2.7.2 1.1.1.1.1.1.1.2zm-13.4-.3l.4-1.8c.1 0 .2.1.2.1.7.3 1.4.5 2.1.4.2 0 .5-.1.7-.2.5-.2.5-.7.1-1.1-.2-.2-.5-.3-.8-.5-.4-.2-.8-.4-1.1-.7-1.2-1-.8-2.4-.1-3.1.6-.4.9-.8 1.7-.8 1.2 0 2.5 0 3.1.2h.1c-.1.6-.2 1.1-.4 1.7-.5-.2-1-.4-1.5-.4-.3 0-.6 0-.9.1-.2 0-.3.1-.4.2-.2.2-.2.5 0 .7l.5.4c.4.2.8.4 1.1.6.5.3 1 .8 1.1 1.4.2.9-.1 1.7-.9 2.3-.5.4-.7.6-1.4.6-1.4 0-2.5.1-3.4-.2-.1.2-.1.2-.2.1zm-3.5.3c.1-.7.1-.7.2-1 .5-2.2 1-4.5 1.4-6.7.1-.2.1-.3.3-.3H18c-.2 1.2-.4 2.1-.7 3.2-.3 1.5-.6 3-1 4.5 0 .2-.1.2-.3.2M5 8.2c0-.1.2-.2.3-.2h3.4c.5 0 .9.3 1 .8l.9 4.4c0 .1 0 .1.1.2 0-.1.1-.1.1-.1l2.1-5.1c-.1-.1 0-.2.1-.2h2.1c0 .1 0 .1-.1.2l-3.1 7.3c-.1.2-.1.3-.2.4-.1.1-.3 0-.5 0H9.7c-.1 0-.2 0-.2-.2L7.9 9.5c-.2-.2-.5-.5-.9-.6-.6-.3-1.7-.5-1.9-.5L5 8.2z" fill="#142688"/></svg>
+            </li></ul></div>
+  </div>
+</div>
+
+</div></div><script src="//cdn.shopify.com/s/javascripts/currencies.js"></script><script src="//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/libs.js?v=10851540691509871084"></script>
+    <script src="//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/script.js?v=6402475232270751765" defer></script>
+  <script>var ShopifyAPI = ShopifyAPI || {};var langify = langify || {};langify.tools = langify.tools || {compareJQueryVersion: function(a,b) {if (a === b) {return 0;}var a_components = a.split(".");var b_components = b.split(".");var len = Math.min(a_components.length, b_components.length);for (var i = 0; i < len; i++) {if (parseInt(a_components[i]) > parseInt(b_components[i])) {return 1;}if (parseInt(a_components[i]) < parseInt(b_components[i])) {return -1;}}if (a_components.length > b_components.length) {return 1;}if (a_components.length < b_components.length) {return -1;}return 0;}};langify.helper = langify.helper || {getCookieEnabled: function() {var cookieEnabled = navigator.cookieEnabled ? true : false;if(typeof navigator.cookieEnabled == "undefined" && !cookieEnabled) {document.cookie = "testcookie";cookieEnabled = document.cookie.indexOf("testcookie") != -1 ? true : false;}return cookieEnabled;},getSelectedLanguage: function() {var selectedLanguage = 'ly81140';if(selectedLanguage == '') {selectedLanguage = 'ly81139';}return selectedLanguage;},saveLanguage: function(language) {ShopifyAPI.getCart(function (cart) {var note = cart.note;if(note == 'null') {note = '';}ShopifyAPI.updateCartNote(note, function () {ShopifyAPI.updateCartAttributes({'language': language}, function() {langify.loader.reload();});});});}};langify.loader = langify.loader || {loadScript: function(url, callback) {var script = document.createElement('script');script.type = 'text/javascript';if(script.readyState) {script.onreadystatechange = function () {if(script.readyState == 'loaded' || script.readyState == 'complete') {script.onreadystatechange = null;callback();}};} else {script.onload = function () {callback();};}script.src = url;document.getElementsByTagName('head')[0].appendChild(script);},reload: function() {window.location.reload();}};langify.switcher = langify.switcher || {getHasSelectedLanguage: function() {return 'true' == 'true';},getSlickSwitcher: function() {var switcher = langify.jquery('select[id="ly-slick-languages-switcher"]');if(switcher.length > 0) {return switcher;}return undefined;},getSwitcher: function() {var switcher = $('select[id="ly-languages-switcher"]');if (switcher.length > 0) {return switcher;}return undefined;},init: function() {    var slickSwitcher = langify.switcher.getSlickSwitcher();if(slickSwitcher) {var selectedLanguage = langify.helper.getSelectedLanguage();if(selectedLanguage != '') {slickSwitcher.val(selectedLanguage);}langify.loader.loadScript('//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/ly-select-box.js?v=11879018649228596149', function () {slickSwitcher.ddslick({onSelected: function (data) {langify.helper.saveLanguage(data.selectedData.value);}});});}var switcher = langify.switcher.getSwitcher();if(switcher) {var selectedLanguage = langify.helper.getSelectedLanguage();if(selectedLanguage != '') {switcher.val(selectedLanguage);}switcher.change(function () {langify.helper.saveLanguage(switcher.val());});}$('.ly-languages-switcher-link').click(function () {langify.helper.saveLanguage(this.id);});}};langify.translator = langify.translator || {init:function() { 
+var customContents = [];
+var customTranslations = [];
+
+
+var translateTextNode = function(node) {
+if(node.textContent && node.textContent.trim().length > 0) {
+var src = node.textContent.trim().replace(/(\r\n|\n|\r)/gm,"").replace(/\s+/g," ").toUpperCase();
+if(customContents[src] && node.textContent !== customContents[src]) {
+var newContent = node.textContent.replace(node.textContent.trim(), customContents[src]); if (newContent != node.textContent) { node.textContent = newContent }
+}
+}
+}
+try {var textNodes = $('body').find('*').addBack().not('script').not('style').contents().filter(function() {
+if(this.nodeType === 3) {
+translateTextNode(this);
+}
+});
+} catch(e) {};var target = document.querySelector('body');
+var observer = new MutationObserver(function(mutations) {
+mutations.forEach(function(mutation) {
+var newNodes = mutation.addedNodes;
+if(newNodes) {
+for(i = 0; i < newNodes.length; i++) {
+try {var textNodes = $(newNodes[i]).find('*').addBack().not('script').not('style').contents().filter(function() {
+if(this.nodeType === 3) {
+translateTextNode(this);
+}
+});
+} catch(e) {};}
+}
+if(mutation.type === 'characterData') {
+translateTextNode(mutation.target);
+}
+});
+});
+var config = { childList: true, characterData: true, subtree: true }
+observer.observe(target, config);
+}};langify.currency = langify.currency || {getHasSelectedCurrency: function() {return '' == 'true';},getCurrencyForLanguage: function(language) {var languageToCurrencies = [];return languageToCurrencies[language];},getCurrencySwitcher: function() {var currencySwitcher = $('#currencies');if(currencySwitcher.length) {return currencySwitcher;} else {return null;}},init: function() {if(!langify.currency.getHasSelectedCurrency()) { var currencySwitcher = langify.currency.getCurrencySwitcher();if(typeof Currency != 'undefined' && currencySwitcher) {currencySwitcher.change(function() {ShopifyAPI.getCart(function (cart) {var note = cart.note;if(note == 'null') {note = '';}ShopifyAPI.updateCartNote(note, function () {ShopifyAPI.updateCartAttributes({'custom_currency': 'true'},function() {});});});});var selectedLanguage = langify.helper.getSelectedLanguage();var currencyForLanguage = langify.currency.getCurrencyForLanguage(selectedLanguage);if(currencyForLanguage) {var currentCurrency = Currency.cookie.read();Currency.currentCurrency = currencyForLanguage;Currency.cookie.write(currencyForLanguage);Currency.convertAll(currentCurrency, currencyForLanguage);currencySwitcher.val(currencyForLanguage);var selectedCurrencySpan = $('span.selected-currency');if(selectedCurrencySpan.length) {selectedCurrencySpan.text(currencyForLanguage);}}} }}};langify.core = langify.core || {onComplete: function() {ShopifyAPI.attributeToString = function(attribute) {if((typeof attribute) !== 'string') {attribute += '';if(attribute === 'undefined') {attribute = '';}}return jQuery.trim(attribute);};ShopifyAPI.getCart = function(callback) {jQuery.getJSON('/cart.js', function (cart, textStatus) {if((typeof callback) === 'function') {callback(cart);}});};ShopifyAPI.updateCartNote = function(note, callback) {var params = {type: 'POST',url: '/cart/update.js',data: 'note=' + this.attributeToString(note),dataType: 'json',success: function(cart) {if((typeof callback) === 'function') {callback(cart);}},error: this.onError};jQuery.ajax(params);};ShopifyAPI.updateCartAttributes = function(attributes, callback) {var data = '';var that = this;if(jQuery.isArray(attributes)) {jQuery.each(attributes, function(indexInArray, valueOfElement) {var key = that.attributeToString(valueOfElement.key);if (key !== '') {data += 'attributes[' + key + ']=' + that.attributeToString(valueOfElement.value) + '&';}});} else if ((typeof attributes === 'object') && attributes !== null) {jQuery.each(attributes, function(key, value) {data += 'attributes[' + that.attributeToString(key) + ']=' + that.attributeToString(value) + '&';});}var params = {type: 'POST',url: '/cart/update.js',data: data,dataType: 'json',success: function(cart) {if((typeof callback) === 'function') {callback(cart);}},error: this.onError};jQuery.ajax(params);};ShopifyAPI.onError = function(XMLHttpRequest, textStatus) {};langify.switcher.init();langify.translator.init();langify.currency.init();
+if((typeof langifyCompleteCallback) === 'function') {var languages = [];languages["ly81139"] = {name: "English"};languages["ly81140"] = {name: "Arabic"};langifyCompleteCallback({protocol: "https://",useDomains: false,languages: languages,saveLanguage: langify.helper.saveLanguage || langify.helper.changeLanguage,currentLanguage: langify.helper.getSelectedLanguage()});}
+var LySwitcherDrawer = LySwitcherDrawer || {
+  templateList: new Array(),
+  init: function() {
+    LySwitcherDrawer._fetchDrawerData();
+    setTimeout(function() {
+      for(var i=0; i<LySwitcherDrawer.templateList.length; i++) {
+        var template = LySwitcherDrawer.templateList[i];
+
+        if(template.target){
+          var $orientationTargets = $('body').find(template.target);
+        } else {
+          var $orientationTargets = $('body').find('a[href="/cart"], a[href="#cart"], .cart-toggle, .site-header__cart');
+        }
+
+        $orientationTargets.each(function() {
+          LySwitcherDrawer._draw(template, $(this));
+        });
+      }
+      LySwitcherDrawer._bindSwitcherEvents();
+    }, 500);
+  },
+  _fetchDrawerData: function() {
+    var me = this;
+    $('.ly-drawer-template').each(function(i) {
+      me.templateList.push({
+        id: i,
+        align: $(this).data('align'),
+        target: $(this).data('target'),
+        targetIsContainer: $(this).data('target-is-container'),
+        type: $(this).data('type'),
+        css: $(this).data('css'),
+        class: $(this).data('class'),
+        template: $(this).html()
+      });
+      $(this).remove();
+    });
+  },
+
+
+  _draw: function(template, $orientationTarget) {
+    var $switcherElem = null;
+    var switcherHtml = template.template;
+    var $target = $orientationTarget;
+    if(template.targetIsContainer === true) {
+      if(template.align === 'left') {
+        $switcherElem = $orientationTarget.prepend(switcherHtml);
+      } else if(template.align === 'right') {
+        $switcherElem = $orientationTarget.append(switcherHtml);
+      } else {
+        $switcherElem = $orientationTarget.append(switcherHtml);
+      }
+    } else {
+      if(template.align === 'left') {
+        $switcherElem = $orientationTarget.before(switcherHtml);
+      } else if(template.align === 'right') {
+        $switcherElem = $orientationTarget.after(switcherHtml);
+      } else {
+        $switcherElem = $orientationTarget.after(switcherHtml);
+      }
+    }
+    $switcherElem.find('.ly-languages-switcher-dropdown, .ly-languages-image-dropdown-switcher, .ly-languages-image-dropdown-icons-switcher, .ly-languages-links-switcher, .ly-languages-links-icons-switcher').attr('style', template.css);
+  },
+  _bindSwitcherEvents: function() {
+    $('.ly-languages-image-dropdown-switcher, .ly-languages-image-dropdown-icons-switcher').click(function(e) {
+      e.preventDefault();
+      var dropdownList = $(this).find('ul');
+      if($(this).data('dropup') === true) {
+        dropdownList.css('bottom', $(this).outerHeight());
+      } else {
+        dropdownList.css('top', $(this).outerHeight());
+      }
+      if($(this).hasClass('ly-is-open')) {
+        $(this).removeClass('ly-is-open');
+        dropdownList.attr('style', 'display:none !important;')
+      } else {
+        $(this).addClass('ly-is-open');
+        if($(this).data('dropup') === true) {
+          dropdownList.attr('style', 'display:inline-block !important;bottom:' + $(this).outerHeight() + 'px')
+        } else {
+          dropdownList.attr('style', 'display:inline-block !important;top:' + $(this).outerHeight() + 'px')
+        }
+      }
+    });
+    $('.ly-languages-link').click(function (e) {
+      langify.helper.saveLanguage(this.id);
+    });
+    $('.ly-languages-switcher-dropdown').change(function(e) {
+      langify.helper.saveLanguage($(this).val());
+    });
+  },
+};
+LySwitcherDrawer.init();},init: function() {if(typeof jQuery === 'undefined') {langify.loader.loadScript('//cdn.jsdelivr.net/jquery/1.9.1/jquery.min.js', function() {langify.jquery = $;langify.core.onComplete();});} else if(langify.tools.compareJQueryVersion(jQuery.fn.jquery, '1.7.0') <= 0) {langify.loader.loadScript('//cdn.jsdelivr.net/jquery/1.9.1/jquery.min.js', function() {langify.jquery = jQuery.noConflict(true);langify.core.onComplete();});} else {langify.jquery = $;langify.core.onComplete();}}};
+!function(e,t){typeof module!="undefined"?module.exports=t():typeof define=="function"&&typeof define.amd=="object"?define(t):this[e]=t()}("domready",function(){var e=[],t,n=typeof document=="object"&&document,r=n&&n.documentElement.doScroll,i="DOMContentLoaded",s=n&&(r?/^loaded|^c/:/^loaded|^i|^c/).test(n.readyState);return!s&&n&&n.addEventListener(i,t=function(){n.removeEventListener(i,t),s=1;while(t=e.shift())t()}),function(t){s?setTimeout(t,0):e.push(t)}})
+try {domready(langify.core.init);} catch(error) {langify.core.init();}</script>
+<style>
+.ly-arrow-white  {
+    background:url(data:image/svg+xml;utf8;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAxMjkgMTI5IiBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCAxMjkgMTI5IiB3aWR0aD0iMTZweCIgaGVpZ2h0PSIxNnB4Ij4KICA8Zz4KICAgIDxwYXRoIGQ9Im0xMjEuMywzNC42Yy0xLjYtMS42LTQuMi0xLjYtNS44LDBsLTUxLDUxLjEtNTEuMS01MS4xYy0xLjYtMS42LTQuMi0xLjYtNS44LDAtMS42LDEuNi0xLjYsNC4yIDAsNS44bDUzLjksNTMuOWMwLjgsMC44IDEuOCwxLjIgMi45LDEuMiAxLDAgMi4xLTAuNCAyLjktMS4ybDUzLjktNTMuOWMxLjctMS42IDEuNy00LjIgMC4xLTUuOHoiIGZpbGw9IiNGRkZGRkYiLz4KICA8L2c+Cjwvc3ZnPgo=) no-repeat top left;
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    position: relative;
+    -webkit-transition: transform 0.25s;
+    -moz-transition: transform 0.25s;
+    transition: transform 0.25s;
+}
+.ly-arrow-black {
+    background:url(data:image/svg+xml;utf8;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAxMjkgMTI5IiBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCAxMjkgMTI5IiB3aWR0aD0iMTZweCIgaGVpZ2h0PSIxNnB4Ij4KICA8Zz4KICAgIDxwYXRoIGQ9Im0xMjEuMywzNC42Yy0xLjYtMS42LTQuMi0xLjYtNS44LDBsLTUxLDUxLjEtNTEuMS01MS4xYy0xLjYtMS42LTQuMi0xLjYtNS44LDAtMS42LDEuNi0xLjYsNC4yIDAsNS44bDUzLjksNTMuOWMwLjgsMC44IDEuOCwxLjIgMi45LDEuMiAxLDAgMi4xLTAuNCAyLjktMS4ybDUzLjktNTMuOWMxLjctMS42IDEuNy00LjIgMC4xLTUuOHoiIGZpbGw9IiMwMDAwMDAiLz4KICA8L2c+Cjwvc3ZnPgo=) no-repeat top left;;
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    position: relative;
+    -webkit-transition: transform 0.25s;
+    -moz-transition: transform 0.25s;
+    transition: transform 0.25s;
+}
+.ly-languages-image-dropdown-switcher,
+.ly-languages-image-dropdown-icons-switcher {
+    text-align: left;
+    display: inline-block;
+    color: #ffffff;
+    padding: 5px 10px 5px 10px;
+    background: #000000;
+    position: relative;
+    user-select: none;
+    cursor: pointer;
+}
+.ly-image-dropdown-current {
+    display: block;
+    vertical-align: middle;
+}
+.ly-image-dropdown-current-inner {
+    display: inline-block;
+    vertical-align: middle;
+}
+.ly-image-dropdown-current-inner-image {
+    margin-right: 10px;
+}
+.ly-image-dropdown-current-inner-text {
+    margin-right: 10px;
+}
+.ly-image-dropdown-icons-list,
+.ly-image-dropdown-list {
+    display: none !important;
+    list-style: none;
+    position: absolute;
+    left: 0;
+    padding: inherit !important;
+    margin: 0;
+    background: #000000;
+    z-index: 99999;
+    text-align: left;
+    width: auto !important;
+}
+.ly-image-dropdown-list-element,
+.ly-image-dropdown-icons-list-element {
+    color: inherit !important;
+}
+.ly-image-dropdown-list > li,
+.ly-image-dropdown-icons-list > li {
+    margin: 0;
+    display: block;
+}
+.ly-image-dropdown-list-element-left {
+    margin-right: 10px;
+}
+.ly-image-dropdown-list-element-right {
+    text-align: left;
+}
+.ly-image-dropdown-list-element-left,
+.ly-image-dropdown-list-element-right {
+    vertical-align: middle;
+}
+.ly-languages-switcher-dropdown {
+    display: inline-block;
+}
+.ly-languages-links-icons-switcher,
+.ly-languages-links-switcher {
+    display: inline-block;
+}
+.ly-languages-links-icons-switcher > .ly-languages-link,
+.ly-languages-links-switcher > .ly-languages-link {
+    margin-right: 10px;
+    padding: inherit !important;
+    color: inherit !important;
+}
+.ly-image-dropdown-list-element,
+.ly-image-dropdown-icons-list-element {
+    padding: inherit !important;
+}
+.ly-is-uppercase {
+    text-transform: uppercase;
+}
+.ly-bright-theme {
+    background: #ffffff;
+    color: #000000;
+}
+.ly-arrow-up {
+    transform: rotateZ(180deg);
+}
+
+.ly-languages-image-dropdown-switcher.ly-is-open .ly-arrow-white,
+.ly-languages-image-dropdown-switcher.ly-is-open .ly-arrow-black,
+.ly-languages-image-dropdown-icons-switcher.ly-is-open .ly-arrow-white,
+.ly-languages-image-dropdown-icons-switcher.ly-is-open .ly-arrow-black {
+    transform: rotate(180deg);
+}
+.ly-languages-image-dropdown-switcher.ly-is-open .ly-arrow-white.ly-arrow-up,
+.ly-languages-image-dropdown-switcher.ly-is-open .ly-arrow-black.ly-arrow-up,
+.ly-languages-image-dropdown-icons-switcher.ly-is-open .ly-arrow-white.ly-arrow-up,
+.ly-languages-image-dropdown-icons-switcher.ly-is-open .ly-arrow-black.ly-arrow-up {
+    transform: rotate(360deg);
+}
+</style>
+<link rel="dns-prefetch" href="https://store.swymrelay.com" crossorigin>
+<link rel="dns-prefetch" href="//swymprod.azureedge.net/code/swym-shopify.js">
+<link rel="preconnect" href="//swymprod.azureedge.net/code/swym-shopify.js">
+<script id="swym-snippet">
+  window.swymLandingURL = document.URL;
+  (function loadSwymFaster(){
+    var elScripts = document.querySelectorAll("script:not([src]):not([class]):not([id])"), scriptLoadScript, scriptLoadScriptText;
+    for(var i = 0; i < elScripts.length; i++){
+      var elScript = elScripts[i];
+      // TODO change swym- check to script metafield
+      if(elScript.innerText.indexOf('swym-shopify.js') > -1){
+        scriptLoadScriptText = elScript.innerText;
+        break;
+      }
+    }
+    if(scriptLoadScriptText) {
+      var startStr = 'var urls =';
+      var startIdx = scriptLoadScriptText.indexOf(startStr);
+      var endStr = '"];';
+      var endIdx = scriptLoadScriptText.indexOf(endStr,startIdx);
+      var listOfUrlsText = scriptLoadScriptText.slice(startIdx + startStr.length, endIdx + endStr.length);
+      var s = document.createElement('script');
+      s.type = 'text/javascript';
+      s.src = ("\/\/swymprod.azureedge.net\/code\/swym-shopify.js" || "//swymprod.azureedge.net/code/swym-shopify.js") + "?shop=hafoof.myshopify.com";
+      var x = document.getElementsByTagName('script')[0];
+      x.parentNode.insertBefore(s, x);
+    }
+  })();
+  window.swymCart = {"note":"","attributes":{"custom_language":"true","language":"ly81140"},"original_total_price":0,"total_price":0,"total_discount":0,"total_weight":0.0,"item_count":0,"items":[],"requires_shipping":false,"currency":"USD","items_subtotal_price":0,"cart_level_discount_applications":[]};
+  window.swymPageLoad = function(){
+    window.SwymProductVariants = window.SwymProductVariants || {};
+    window.SwymHasCartItems = 0 > 0;
+    window.SwymPageData = {}, window.SwymProductInfo = {};
+    var unknown = {et: 0};
+    window.SwymPageData = unknown;
+    
+    window.SwymPageData.uri = window.swymLandingURL;
+  };
+
+  if(window.selectCallback){
+    (function(){
+      // Variant select override
+      var originalSelectCallback = window.selectCallback;
+      window.selectCallback = function(variant){
+        originalSelectCallback.apply(this, arguments);
+        try{
+          if(window.triggerSwymVariantEvent){
+            window.triggerSwymVariantEvent(variant.id);
+          }
+        }catch(err){
+          console.warn("Swym selectCallback", err);
+        }
+      };
+    })();
+  }
+  window.swymCustomerId = null;
+  var swappName = ("Wishlist" || "Wishlist");
+  var swymJSObject = {
+    pid: "Wod5fNOwNf\/X9GbE29Ir0TZ7SyR9QdrWFyoogawLYlA=" || "Wod5fNOwNf/X9GbE29Ir0TZ7SyR9QdrWFyoogawLYlA=",
+    interface: "/apps/swym" + swappName + "/interfaces/interfaceStore.php?appname=" + swappName
+  };
+  window.swymJSShopifyLoad = function(){
+    if(window.swymPageLoad) swymPageLoad();
+    if(!window._swat) {
+      (function (s, w, r, e, l, a, y) {
+        r['SwymRetailerConfig'] = s;
+        r[s] = r[s] || function (k, v) {
+          r[s][k] = v;
+        };
+      })('_swrc', '', window);
+      _swrc('RetailerId', swymJSObject.pid);
+      _swrc('Callback', function(){initSwymShopify();});
+    }else if(window._swat.postLoader){
+      _swrc = window._swat.postLoader;
+      _swrc('RetailerId', swymJSObject.pid);
+      _swrc('Callback', function(){initSwymShopify();});
+    }else{
+      initSwymShopify();
+    }
+  }
+  if(!window._SwymPreventAutoLoad) {
+    swymJSShopifyLoad();
+  }
+  window.swymGetCartCookies = function(){
+    var RequiredCookies = ["cart", "swym-session-id", "swym-swymRegid", "swym-email"];
+    var reqdCookies = {};
+    RequiredCookies.forEach(function(k){
+      reqdCookies[k] = _swat.storage.getRaw(k);
+    });
+    var cart_token = window.swymCart.token;
+    var data = {
+        action:'cart',
+        token:cart_token,
+        cookies:reqdCookies
+    };
+    return data;
+  }
+
+  window.swymGetCustomerData = function(){
+    
+    return {status:1};
+    
+  }
+</script>
+<style id="safari-flasher-pre"></style>
+<script>
+  if (navigator.userAgent.indexOf('Safari') != -1 && navigator.userAgent.indexOf('Chrome') == -1) {
+    document.getElementById("safari-flasher-pre").innerHTML = ''
+      + '#swym-plugin,#swym-hosted-plugin{display: none;}'
+      + '.swym-button.swym-add-to-wishlist{display: none;}'
+      + '.swym-button.swym-add-to-watchlist{display: none;}'
+      + '#swym-plugin  #swym-notepad, #swym-hosted-plugin  #swym-notepad{opacity: 0; visibility: hidden;}'
+      + '#swym-plugin  #swym-notepad, #swym-plugin  #swym-overlay, #swym-plugin  #swym-notification,'
+      + '#swym-hosted-plugin  #swym-notepad, #swym-hosted-plugin  #swym-overlay, #swym-hosted-plugin  #swym-notification'
+      + '{-webkit-transition: none; transition: none;}'
+      + '';
+    window.SwymCallbacks = window.SwymCallbacks || [];
+    window.SwymCallbacks.push(function(tracker){
+      tracker.evtLayer.addEventListener(tracker.JSEvents.configLoaded, function(){
+        // flash-preventer
+        var x = function(){
+          SwymUtils.onDOMReady(function() {
+            var d = document.createElement("div");
+            d.innerHTML = "<style id='safari-flasher-post'>"
+              + "#swym-plugin:not(.swym-ready),#swym-hosted-plugin:not(.swym-ready){display: none;}"
+              + ".swym-button.swym-add-to-wishlist:not(.swym-loaded){display: none;}"
+              + ".swym-button.swym-add-to-watchlist:not(.swym-loaded){display: none;}"
+              + "#swym-plugin.swym-ready  #swym-notepad, #swym-plugin.swym-ready  #swym-overlay, #swym-plugin.swym-ready  #swym-notification,"
+              + "#swym-hosted-plugin.swym-ready  #swym-notepad, #swym-hosted-plugin.swym-ready  #swym-overlay, #swym-hosted-plugin.swym-ready  #swym-notification"
+              + "{-webkit-transition: opacity 0.3s, visibility 0.3ms, -webkit-transform 0.3ms !important;-moz-transition: opacity 0.3s, visibility 0.3ms, -moz-transform 0.3ms !important;-ms-transition: opacity 0.3s, visibility 0.3ms, -ms-transform 0.3ms !important;-o-transition: opacity 0.3s, visibility 0.3ms, -o-transform 0.3ms !important;transition: opacity 0.3s, visibility 0.3ms, transform 0.3ms !important;}"
+              + "</style>";
+            document.head.appendChild(d);
+          });
+        };
+        setTimeout(x, 10);
+      });
+    });
+  }
+</script>
+<style id="swym-product-view-defaults">
+  /* Hide when not loaded */
+  .swym-button.swym-add-to-wishlist-view-product:not(.swym-loaded){
+    display: none;
+  }
+</style>
+
+
+ 
+
+
+<div class="smile-shopify-init"
+  data-channel-key="channel_zZUV4avnONRMQAPB6ChekAV4"
+
+></div>
+
+
+	
+
+        
+	
+            
+
+
+
+
+     
+        
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style type="text/css">
+  .flits-wsl-btn-div{position:relative;display:inline-block}.flits-wsl-icon{text-align:left;display:inline-block;padding:10px 0;cursor:pointer;pointer-events:all;opacity:1;border:none}.flits-wsl-btn{border:1px solid #305875;padding-left:35px;padding:10px;font-family:Arial,Tahoma,Verdana,FreeSans,sans-serif;display:inline-block;white-space:nowrap;line-height:1em;position:relative;outline:none;overflow:visible;cursor:pointer;-moz-border-radius:4px;-webkit-border-radius:4px}.flits-wsl-heart-empty,.flits-wsl-heart-filled{position:absolute;left:3%;top:7px;width:25px}.flits-wsl-product-count{cursor:default;padding:4px;font-size:12px;background-color:white;border:1px solid silver;border-radius:3px;}.flits-wsl-product-default-count{position:absolute!important;left:35px!important;top:18px!important}.flits-wsl-coll-page-heart-empty{display:inline-block;background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEwAACxMBAJqcGAAAATRJREFUSInt1M8rRFEYxvHPGEVZkFKKpb3/woqlra0iZfyKkJ2UCPnRLJTtLJUF/gAbSwtLGylbC6Gpsbh3Mk5zZ+a67HxX577ve573ec/pHv5pQr5JvhddeE3I96EDb0kCuYTYFMbxhAoGcY79uGYWY3iMTfajhGJc35AzFHyfrg3TsUgJk4G5PBZwGoqFRzSBD2wHTiq4xQAecBLsq+AGw6Jp75LcX4nONIn2OqZq6cRluCF08t5AoNwgR53Lbgu+6116Wr5phA3K6M4g3iO6w0RGcZihwQlGagPhBBd4wfoPxDfwjOtWirexmkJ8DZtpHe1iuYW6FWylFa+yh8UG+SXRtJk4wFyd+Dx2sopXORI9cFUKouma0uqPlcMx7uP1EGZSGGy5STFu9Gfk/M5z8s8Xn64EMobWUtQ6AAAAAElFTkSuQmCC);width:24px;height:24px;background-size:100%;vertical-align:top;cursor:pointer}.flits-wsl-coll-page-heart-filled{display:inline-block;background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEwAACxMBAJqcGAAAAglJREFUSInlk81LVGEUh5/33JmxEKxFixZFQTbJBCKYUdGHFyeQ2hQ0aMvaRQW1q7+ifyE0CKSFWzMYKJiZGgSFcSYtKLGF5CYoM5uZc1rYjCPOZ86us3rf+/7O85x7uS/89zURi3kTsZhX69xVbqb7+/cFg+sPMHfDhDCAYQtivAhI8cn5xMJ3gNTp7q5fEnqIcVPFhQET1UWce16Z2yZ4PdATVvFeIhypMcznopPhYD5vGvCmgKPVQop9ChR0+GL6/WJZMNXb29mxNz+HyLF6n0PRZQBBDtfP8aHr956+UzMzPwUg1Fm43wheAjeCb+Y4/iO0fufvGpy6kUZNrZaqjZQFKnai3QKQnrIAdYV2452Q3xI4ZtstMNO5ssDBWLsFzrnxsoCOA08N3rWNbqRWD50cg4qLFh+IHHQB9wbo3iX+oxXsgp/OrkDpDQA/nV0polHQL/9KVnS5iEZL8G0CgKFkbqnoAlFVW20VbqpfzQUuDyVzS5XPXbVw/FykzxUtjsj+5kbXb+Y5309kd/yNUi3vJ7KzTuQq6FoT9DU870o1eE0BwKXkfAL1rqNs1GazYca1wUQmWStSUwAw+DYzbaKjqO686aoFEx31U7lX9Rh1BQB+MjdpIrcVbGtwzDzvlp/MTTbqbyjYlMyPC9wr7Z1y109knjXT21LFz0Qex89GHrUdvJv6A2EZxk2RhllEAAAAAElFTkSuQmCC);width:24px;height:24px;background-size:100%;vertical-align:top;cursor:pointer}.flits-tingle-modal *{box-sizing:border-box}.flits-tingle-modal{position:fixed;top:0;right:0;bottom:0;left:0;z-index:1000;display:-webkit-box;display:-ms-flexbox;display:flex;visibility:hidden;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-align:center;-ms-flex-align:center;align-items:center;overflow:hidden;background:rgba(0,0,0,.8);opacity:0;cursor:pointer;-webkit-transition:-webkit-transform .2s ease;transition:-webkit-transform .2s ease;transition:transform .2s ease;transition:transform .2s ease,-webkit-transform .2s ease}.flits-tingle-modal--noClose .flits-tingle-modal__close,.flits-tingle-modal__closeLabel{display:none}.flits-tingle-modal--confirm .flits-tingle-modal-box{text-align:center}.flits-tingle-modal--noOverlayClose{cursor:default}.flits-tingle-modal__close{position:fixed;top:0;right:6px;z-index:1000;padding:0;width:auto;height:auto;border:none;background-color:transparent;color:black;font-size:30px;font-family:monospace;line-height:1;cursor:pointer;opacity:.5;-webkit-transition:all .3s ease;transition:all .3s ease}.flits-tingle-modal__close:hover{color:black;opacity:1}.flits-tingle-modal-box{position:relative;-ms-flex-negative:0;flex-shrink:0;margin-top:auto;margin-bottom:auto;width:40%;border-radius:0;background:#fff;opacity:1;cursor:auto;-webkit-transition:-webkit-transform .3s cubic-bezier(.175,.885,.32,1.275);transition:-webkit-transform .3s cubic-bezier(.175,.885,.32,1.275);transition:transform .3s cubic-bezier(.175,.885,.32,1.275);transition:transform .3s cubic-bezier(.175,.885,.32,1.275),-webkit-transform .3s cubic-bezier(.175,.885,.32,1.275);-webkit-transform:scale(.8);-ms-transform:scale(.8);transform:scale(.8)}.flits-tingle-modal-box__content{padding:15px}.flits-tingle-modal-box__footer{padding:1.5rem 2rem;width:auto;border-bottom-right-radius:4px;border-bottom-left-radius:4px;background-color:#f5f5f5;cursor:auto}.flits-tingle-modal-box__footer::after{display:table;clear:both;content:""}.flits-tingle-modal-box__footer--sticky{position:fixed;bottom:-200px;z-index:10001;opacity:1;-webkit-transition:bottom .3s ease-in-out .3s;transition:bottom .3s ease-in-out .3s}.flits-tingle-enabled{overflow:hidden;height:100%}.flits-tingle-modal--visible .flits-tingle-modal-box__footer{bottom:0}.flits-tingle-enabled .flits-tingle-content-wrapper{-webkit-filter:blur(15px);filter:blur(15px)}.flits-tingle-modal--visible{visibility:visible;opacity:1}.flits-tingle-modal--visible .flits-tingle-modal-box{-webkit-transform:scale(1);-ms-transform:scale(1);transform:scale(1)}.flits-tingle-modal--overflow{overflow-y:scroll;padding-top:8vh}.flits-tingle-btn{display:inline-block;margin:0 .5rem;padding:1rem 2rem;border:none;background-color:grey;box-shadow:none;color:#fff;vertical-align:middle;text-decoration:none;font-size:inherit;font-family:inherit;line-height:normal;cursor:pointer;-webkit-transition:background-color .4s ease;transition:background-color .4s ease}.flits-tingle-btn--primary{background-color:#3498db}.flits-tingle-btn--danger{background-color:#e74c3c}.flits-tingle-btn--default{background-color:#34495e}.flits-tingle-btn--pull-left{float:left}.flits-tingle-btn--pull-right{float:right}@media (max-width:540px){.flits-tingle-modal{top:0;display:block;padding-top:0;width:100%}.flits-tingle-modal-box{width:auto;border-radius:0}.flits-tingle-modal-box__content{overflow-y:scroll}.flits-tingle-modal--noClose{top:0}.flits-tingle-modal-box__footer .flits-tingle-btn{display:block;float:none;margin-bottom:1rem;width:100%}.flits-tingle-modal__close{position:relative!important;top:0;right:0;left:0;display:block;width:100%;height:40px;border:none;background-color:#2c3e50;box-shadow:none;color:#fff;opacity:1;line-height:40px}.flits-tingle-modal__closeLabel{display:inline-block;vertical-align:middle;font-size:15px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,"Fira Sans","Droid Sans","Helvetica Neue",sans-serif}.flits-tingle-modal__closeIcon{display:inline-block;margin-right:.5rem;vertical-align:middle;font-size:25px}}
+  .flits-wsl-icon button{
+    outline:0;
+  }
+  .flits-wsl-heart-empty, .flits-wsl-heart-filled{
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    vertical-align: middle !important;
+  }
+  .flits-wishlist-collection-page .flits-wsl-icon button,
+  .flits-wishlist-product-page .flits-wsl-icon,
+  .flits-wishlist-collection-page .flits-wsl-icon{
+    padding:0px;
+  }
+  .flits-wishlist-ul li span.flits-wsl-product-remove {
+    padding-top:1px !important;
+  }
+</style>
+
+
+
+<div id="flits-wsl-guest-modal" style="display:none;">
+  <form id='flits-guest-wsl-form'>
+    <h4 style='margin-top:10px;margin-bottom:10px;'>
+      WHAT&#39;S YOUR EMAIL?
+    </h4>
+    <input type='email' class='' name='email' id='flits_email_id' placeholder="Email address"
+           style='width:100%;margin-top:10px;margin-bottom: 10px;' required>
+    <div style='text-align:center; margin-top:10px;margin-bottom: 10px;'>
+      <button type="submit" class="btn">
+        ADD TO WISHLIST
+      </button>
+    </div>
+  </form>
+  <div id='flits-wsl-msg-modal' style='text-align:center; display:none'>
+    <span style='text-align:center; font-size:16px'>
+      <strong>
+        Product has been added to your wishlist.
+      </strong>
+    </span>
+    <br>
+    <span style='text-align:center; font-size:16px'>
+      You can view your wishlist by creating or login account.
+    </span>
+    <br>
+    <span style='text-align:center; font-size:13px' id='flits-guest-email'> 
+      Please create account through ##customer_email## email
+    </span>
+    <div style='text-align:center; margin-top:10px;margin-bottom: 10px;'>
+      <a class="btn" href="/account/login">Login</a>
+      <a class="btn" href="/account/register">Register</a>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+<script>
+
+    if (!window.flitsApp || typeof window.flitsApp == "undefined") {
+        window.flitsApp = {};
+
+    }
+    window.flitsApp.multilang = {
+        earned: "Earned",
+        spent: "Spent",
+        loyal_customer: "Loyal Customer",
+        repeat_customer: "Repeat customer",
+        fault_in_product: "Fault in product",
+        canceled_order_first_time_by_customer: "Canceled order first time by customer",
+        delay_in_delivery_time: "Delay in delivery time",
+        registration_credit: "Registration Credit",
+        subscribe_credit: "Subscribe Credit",
+        first_order_credit: "First Order Credit",
+        spent_in_order: "Spent in -1-1 order",
+        spent_in_order_through_pos: "Spent in -1-1 order through POS",
+        applying_credit_message: "Applying Credit Please wait",
+        password_not_match: "Passwords Don&#39;t Match",
+        save_details: "Saving profile details...",
+        saved_successfully: "Details Saved successfully...",
+        something_went_wrong: "Something went wrong please try again...",
+        updating_password: "Updating password...",
+        password_updated_successfully: "Password updated successfully...",
+        updating_address: "Updating Address...",
+        adding_new_address: "Adding New Address...",
+        address_updated_successfully: "Address updated Successfully",
+        address_added_successfully: "Address Added Successfully",
+        delete_address: "Are you sure you wish to delete this address?",
+        deleting_address: "Deleting Address...",
+        address_deleted_successfully: "Address deleted Successfully.",
+        edit_address: "Edit Address",
+        adding_items_to_cart: "Adding items to cart...",
+        items_added_to_cart: "All items added to cart",
+        product_is_deleted_from_shop: "Product is Deleted from shop.",
+        single_product_deleted: "1 Product is deleted. Moving to cart.",
+        all_products_deleted: "All Products are Deleted from shop.",
+        some_products_deleted: "Some products are deleted.Moving to cart"
+    };
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Added by Language Translate by Uplinkly -->
+
+
+
+<link rel="stylesheet" href="https://apps.uplinkly-static.com/static/language-translate/dist/language-translate.css">
+<link rel="stylesheet" href="https://apps.uplinkly-static.com/static/language-translate/world-flags-sprite/stylesheets/flags32.css">
+<div id="google_translate_element" class="gtranslate-inline gtranslate-vertical"></div>
+
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({pageLanguage: "", layout: google.translate.TranslateElement.InlineLayout.VERTICAL, autoDisplay: false}, 'google_translate_element');
+  }
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+
+<script src='//cdn.shopify.com/s/files/1/0264/7595/4260/t/2/assets/ndnapps-easyfaqs.js?v=17939572565796725434' defer='defer'></script>
+</body>
+</html>
+
+<style type="text/css">
+    .aliorders-bukl-action-edit {
+        position: fixed;
+        left: 20px;
+        bottom: 88px;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+        display: none;
+        z-index: 9999;
+    }
+    .aliorders-bukl-action-edit > span {
+      	position: relative;
+        display: inline-block;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+    }
+  	.ao__tooltip_wrap {
+      	display: none;
+  		padding: 10px 15px;
+      	position: absolute;
+      	top: 1px;
+      	left: calc(100% + 10px);
+      	font-size: 13px;
+      	border-radius: 6px;
+      	background: #242539;
+      	color: #FFF;
+      	white-space: nowrap;
+  	}
+    .ao__tooltip_wrap.active {
+        display: block
+    }
+    .ao__tooltip_wrap > span {
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 10px 8px 10px 0;
+        border-color: transparent #242539 transparent transparent;
+        position: absolute;
+        top: 19px;
+        left: -8px;
+    }
+</style>
+<script type="text/javascript">
+    document.addEventListener('DOMContentLoaded', function() {
+        function loadScript(url, callback){
+            var script = document.createElement("script")
+            script.type = "text/javascript";
+            if (script.readyState){
+                script.onreadystatechange = function(){
+                    if (script.readyState == "loaded" ||
+                        script.readyState == "complete"){
+                        script.onreadystatechange = null;
+                        callback();
+                    }
+                };
+            } else {
+                script.onload = function(){
+                    callback();
+                };
+            }
+            script.src = url;
+            document.getElementsByTagName("head")[0].appendChild(script);
+        }
+
+        let adminBarIframe = document.getElementById('admin-bar-iframe');
+        let checkShopStatus = function($, adminBarIframe) {
+            let status = 0;
+            $.ajax({
+                url: "https://aliorders.fireapps.io/api/shop/hafoof.myshopify.com",
+                dataType: "json",
+                success : function(res) {
+                    status = res.data.status;
+                    if(status == 1 && adminBarIframe != null) {
+                        $(".aliorders-bukl-action-edit").css("display", "block");
+                    } else {
+                        $(".aliorders-bukl-action-edit").css("display", "none");
+                    }
+                    document.getElementById("ao__icon_shop_owner").addEventListener("mouseover", function() {
+                        document.querySelector(".ao__tooltip_wrap").classList.add('active')
+                    });
+
+                    document.getElementById("ao__icon_shop_owner").addEventListener("mouseout", function() {
+                        document.querySelector(".ao__tooltip_wrap").classList.remove('active')
+                    });
+                }
+            });
+        }
+
+        if ((typeof jQuery === "undefined") || (parseFloat(jQuery.fn.jquery) < 1.7)) {
+            loadScript("https://code.jquery.com/jquery-3.3.1.min.js", function(){
+                jQuery191 = jQuery.noConflict(true);
+                checkShopStatus(jQuery191, adminBarIframe);
+            });
+        } else {
+            checkShopStatus(jQuery, adminBarIframe);
+        }
+    });
+</script>
